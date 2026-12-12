@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Peshwai Paithani Silk — Wedding PDF Invitation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Montserrat:wght@400;500;600&family=Yeseva+One&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/base-pdf.css" />
+  <style>
+
+          .pdf-page.page-cover { background: linear-gradient(155deg, #4b154d 0%, #2b0a2c 100%); color: #fcf7ee; }
+          .pdf-page.page-inner { background: #fcf7ee; color: #361037; }
+          .pdf-page.page-rsvp  { background: linear-gradient(160deg, #0e5a5a 0%, #083939 100%); color: #fcf7ee; }
+          .page-content { padding: 20mm 16mm 18mm; text-align: center; justify-content: space-between; }
+          .blessing { font-family: 'Cormorant Garamond', serif; font-size: 11pt; color: #f4d378; font-weight: 600; letter-spacing: 0.08em; }
+          .crest { color: #f4d378; margin: 1.5mm auto; }
+          .host-line { font-size: 8.3pt; letter-spacing: 0.06em; line-height: 1.5; opacity: 0.9; }
+          .invite-line { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 12pt; color: #f4d378; }
+          .couple-names { font-family: 'Yeseva One', serif; font-size: 24pt; color: #fae29b; line-height: 1.2; }
+          .couple-amp { display: block; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 17pt; color: #d9a53b; margin: 1mm 0; }
+          .date-ribbon { border: 1px solid rgba(217,165,59,0.65); background: rgba(14,90,90,0.38); border-radius: 6px; padding: 3.5mm 5mm; margin: 2mm 8mm; }
+          .date-main { font-family: 'Yeseva One', serif; font-size: 11.5pt; color: #fae29b; }
+          .date-sub { font-size: 8pt; letter-spacing: 0.14em; text-transform: uppercase; margin-top: 1mm; }
+          .venue-box { font-size: 8.6pt; line-height: 1.5; }
+          .venue-box strong { display: block; font-family: 'Yeseva One', serif; font-size: 11.5pt; color: #fae29b; }
+          .section-kicker { font-size: 7.8pt; letter-spacing: 0.22em; text-transform: uppercase; color: #0e5a5a; font-weight: 600; }
+          .section-heading { font-family: 'Yeseva One', serif; font-size: 18.5pt; color: #3b113c; margin: 1.5mm 0; }
+          .page-rsvp .section-kicker { color: #f4d378; }
+          .page-rsvp .section-heading { color: #fae29b; }
+          .events-wrap { display: flex; flex-direction: column; gap: 3.6mm; text-align: left; margin: 3mm 0; }
+          .event-card { background: #ffffff; border: 1px solid rgba(217,165,59,0.5); border-left: 4px solid #0e5a5a; border-radius: 6px; padding: 3.4mm 4.5mm; }
+          .event-card-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1mm; }
+          .event-name { font-family: 'Yeseva One', serif; font-size: 11pt; color: #3b113c; }
+          .event-date-pill { font-size: 7.3pt; font-weight: 600; background: #3b113c; color: #fae29b; padding: 0.9mm 2.4mm; border-radius: 4px; }
+          .event-card-meta { font-size: 8.2pt; color: #4c294d; }
+          .event-attire { font-size: 7.5pt; color: #0e5a5a; font-style: italic; margin-top: 1mm; }
+          .family-block { background: rgba(255,255,255,0.08); border: 1px solid rgba(217,165,59,0.45); border-radius: 8px; padding: 4.5mm; margin: 2.5mm 0; }
+          .family-block h4 { font-family: 'Yeseva One', serif; font-size: 11.5pt; color: #fae29b; margin: 0 0 1.2mm; }
+          .family-block p { font-size: 8.3pt; margin: 1mm 0; line-height: 1.5; }
+          .hashtag-pill { display: inline-block; border: 1px solid #f4d378; padding: 1.8mm 5mm; border-radius: 999px; font-size: 8.2pt; color: #fae29b; }
+        
+  </style>
+</head>
+<body data-default-blessing="|| Shri Ganeshaya Namah • Shubhamangal Savdhan ||">
+
+  <!-- Screen-Only Floating Toolbar (Auto-Hidden in PDF Export) -->
+  <header class="pdf-toolbar no-print">
+    <div class="pdf-toolbar-title">
+      <span>Peshwai Paithani Silk</span>
+      <span class="pdf-toolbar-badge">Maharashtrian &bull; 3-Page A5 PDF</span>
+    </div>
+    <div class="pdf-toolbar-actions">
+      <a href="../index.html" class="pdf-btn">&larr; All 12 Templates</a>
+      <button type="button" class="pdf-btn pdf-btn-primary" onclick="window.exportToPDF()">Save / Print as PDF</button>
+    </div>
+  </header>
+
+  <main class="pdf-document">
+
+    <!-- ===================== PAGE 1: COVER INVITATION ===================== -->
+    <section class="pdf-page page-cover">
+      <div class="page-layer-frame"><svg viewBox="0 0 560 794" preserveAspectRatio="none" width="100%" height="100%">
+      <!-- Woven Paithani Gold Zari Bands Top & Bottom -->
+      <rect x="0" y="0" width="560" height="24" fill="#d9a53b"/>
+      <rect x="0" y="26" width="560" height="5" fill="#0e5a5a"/>
+      <rect x="0" y="770" width="560" height="24" fill="#d9a53b"/>
+      <rect x="0" y="763" width="560" height="5" fill="#0e5a5a"/>
+      <!-- Zari Geometric Diamonds on Band -->
+      <g fill="#3b113c" opacity="0.85">
+        <polygon points="40,12 48,4 56,12 48,20"/><polygon points="100,12 108,4 116,12 108,20"/>
+        <polygon points="160,12 168,4 176,12 168,20"/><polygon points="220,12 228,4 236,12 228,20"/>
+        <polygon points="280,12 288,4 296,12 288,20"/><polygon points="340,12 348,4 356,12 348,20"/>
+        <polygon points="400,12 408,4 416,12 408,20"/><polygon points="460,12 468,4 476,12 468,20"/>
+        <polygon points="520,12 528,4 536,12 528,20"/>
+        <polygon points="40,782 48,774 56,782 48,790"/><polygon points="160,782 168,774 176,782 168,790"/>
+        <polygon points="280,782 288,774 296,782 288,790"/><polygon points="400,782 408,774 416,782 408,790"/>
+        <polygon points="520,782 528,774 536,782 528,790"/>
+      </g>
+      <rect x="24" y="46" width="512" height="702" fill="none" stroke="#d9a53b" stroke-width="1.6"/>
+      <rect x="32" y="54" width="496" height="686" fill="none" stroke="#d9a53b" stroke-width="0.7" opacity="0.7"/>
+    </svg></div>
+      <div class="page-content">
+        
+        <div>
+          <div class="blessing" data-field="blessing">|| Shri Ganeshaya Namah • Shubhamangal Savdhan ||</div>
+          <div class="crest"><svg width="64" height="64" viewBox="0 0 80 80" class="divider-svg">
+      <g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+        <path d="M26 50 C20 62, 26 70, 40 70 C54 70, 60 62, 54 50 C50 42, 48 38, 48 34 L32 34 C32 38, 30 42, 26 50 Z" fill="currentColor" fill-opacity="0.16"/>
+        <ellipse cx="40" cy="34" rx="11" ry="3.5"/>
+        <circle cx="40" cy="24" r="9" fill="currentColor" fill-opacity="0.22"/>
+        <path d="M31 28 C18 22, 16 14, 24 14 C28 14, 32 19, 34 25"/>
+        <path d="M49 28 C62 22, 64 14, 56 14 C52 14, 48 19, 46 25"/>
+        <path d="M40 15 C38 8, 42 8, 40 15"/>
+        <path d="M30 52 Q40 58 50 52"/>
+      </g>
+    </svg></div>
+        </div>
+        <div>
+          <p class="host-line" data-field="hostLine">With the divine blessings of Smt. &amp; Shri Rajeshwar Sharma</p>
+          <p class="invite-line" data-field="inviteLine">Cordially invite you to celebrate the auspicious wedding of</p>
+          <h1 class="couple-names">
+            <span data-field="brideName">Ananya</span>
+            <span class="couple-amp">&amp;</span>
+            <span data-field="groomName">Vikramaditya</span>
+          </h1>
+        </div>
+        <div>
+          <div class="date-ribbon">
+            <div class="date-main" data-field="weddingDate">Saturday, 12 December 2026</div>
+            <div class="date-sub" data-field="weddingTime">7:30 PM Onwards</div>
+          </div>
+          <div class="venue-box">
+            <strong data-field="venueName">Taj Falaknuma Palace</strong>
+            <span data-field="venueAddress">Engine Bowli, Falaknuma, Hyderabad, Telangana</span>
+          </div>
+        </div>
+        
+      </div>
+      <div class="page-number-tag">Page 01 &bull; Invitation</div>
+    </section>
+
+    <!-- ===================== PAGE 2: WEDDING ITINERARY ===================== -->
+    <section class="pdf-page page-inner">
+      <div class="page-layer-frame"><svg viewBox="0 0 560 794" preserveAspectRatio="none" width="100%" height="100%">
+      <!-- Woven Paithani Gold Zari Bands Top & Bottom -->
+      <rect x="0" y="0" width="560" height="24" fill="#d9a53b"/>
+      <rect x="0" y="26" width="560" height="5" fill="#0e5a5a"/>
+      <rect x="0" y="770" width="560" height="24" fill="#d9a53b"/>
+      <rect x="0" y="763" width="560" height="5" fill="#0e5a5a"/>
+      <!-- Zari Geometric Diamonds on Band -->
+      <g fill="#3b113c" opacity="0.85">
+        <polygon points="40,12 48,4 56,12 48,20"/><polygon points="100,12 108,4 116,12 108,20"/>
+        <polygon points="160,12 168,4 176,12 168,20"/><polygon points="220,12 228,4 236,12 228,20"/>
+        <polygon points="280,12 288,4 296,12 288,20"/><polygon points="340,12 348,4 356,12 348,20"/>
+        <polygon points="400,12 408,4 416,12 408,20"/><polygon points="460,12 468,4 476,12 468,20"/>
+        <polygon points="520,12 528,4 536,12 528,20"/>
+        <polygon points="40,782 48,774 56,782 48,790"/><polygon points="160,782 168,774 176,782 168,790"/>
+        <polygon points="280,782 288,774 296,782 288,790"/><polygon points="400,782 408,774 416,782 408,790"/>
+        <polygon points="520,782 528,774 536,782 528,790"/>
+      </g>
+      <rect x="24" y="46" width="512" height="702" fill="none" stroke="#d9a53b" stroke-width="1.6"/>
+      <rect x="32" y="54" width="496" height="686" fill="none" stroke="#d9a53b" stroke-width="0.7" opacity="0.7"/>
+    </svg></div>
+      <div class="page-content">
+        <div>
+          <div class="section-kicker">Celebration Schedule</div>
+          <h2 class="section-heading">Wedding Festivities</h2>
+          <div style="font-size: 8.5pt; opacity: 0.8;" data-field="coupleFull">Ananya &amp; Vikramaditya</div>
+        </div>
+
+        <div class="events-wrap" data-events-list data-events-layout="cards"></div>
+
+        <div class="venue-box">
+          <strong style="font-size: 9.5pt;">Dress Code</strong>
+          <span data-field="dressCode">Royal Indian Ethnic &amp; Festive Pastels</span>
+        </div>
+      </div>
+      <div class="page-number-tag">Page 02 &bull; Itinerary</div>
+    </section>
+
+    <!-- ===================== PAGE 3: FAMILY, VENUE & RSVP ===================== -->
+    <section class="pdf-page page-rsvp">
+      <div class="page-layer-frame"><svg viewBox="0 0 560 794" preserveAspectRatio="none" width="100%" height="100%">
+      <!-- Woven Paithani Gold Zari Bands Top & Bottom -->
+      <rect x="0" y="0" width="560" height="24" fill="#d9a53b"/>
+      <rect x="0" y="26" width="560" height="5" fill="#0e5a5a"/>
+      <rect x="0" y="770" width="560" height="24" fill="#d9a53b"/>
+      <rect x="0" y="763" width="560" height="5" fill="#0e5a5a"/>
+      <!-- Zari Geometric Diamonds on Band -->
+      <g fill="#3b113c" opacity="0.85">
+        <polygon points="40,12 48,4 56,12 48,20"/><polygon points="100,12 108,4 116,12 108,20"/>
+        <polygon points="160,12 168,4 176,12 168,20"/><polygon points="220,12 228,4 236,12 228,20"/>
+        <polygon points="280,12 288,4 296,12 288,20"/><polygon points="340,12 348,4 356,12 348,20"/>
+        <polygon points="400,12 408,4 416,12 408,20"/><polygon points="460,12 468,4 476,12 468,20"/>
+        <polygon points="520,12 528,4 536,12 528,20"/>
+        <polygon points="40,782 48,774 56,782 48,790"/><polygon points="160,782 168,774 176,782 168,790"/>
+        <polygon points="280,782 288,774 296,782 288,790"/><polygon points="400,782 408,774 416,782 408,790"/>
+        <polygon points="520,782 528,774 536,782 528,790"/>
+      </g>
+      <rect x="24" y="46" width="512" height="702" fill="none" stroke="#d9a53b" stroke-width="1.6"/>
+      <rect x="32" y="54" width="496" height="686" fill="none" stroke="#d9a53b" stroke-width="0.7" opacity="0.7"/>
+    </svg></div>
+      <div class="page-content">
+        <div>
+          <div class="section-kicker">With Love &amp; Warmth</div>
+          <h2 class="section-heading" data-field="rsvpTitle">RSVP &amp; Best Compliments</h2>
+        </div>
+
+        <div>
+          <div class="family-block">
+            <h4 data-field="brideFull">Ananya Sharma</h4>
+            <p data-field="brideParents">Daughter of Smt. Meera &amp; Shri Rajeshwar Sharma</p>
+          </div>
+          <div class="family-block">
+            <h4 data-field="groomFull">Vikramaditya Kapoor</h4>
+            <p data-field="groomParents">Son of Smt. Sunita &amp; Shri Arvind Kapoor</p>
+          </div>
+          <div class="family-block">
+            <h4>Venue &amp; Contact</h4>
+            <p><strong data-field="venueName">Taj Falaknuma Palace</strong></p>
+            <p data-field="venueAddress">Engine Bowli, Falaknuma, Hyderabad, Telangana</p>
+            <p style="margin-top: 2mm; font-weight: 600;" data-field="rsvpPhone">+91 98480 12345 | +91 98490 67890</p>
+          </div>
+        </div>
+
+        <div>
+          <p style="font-size: 8.3pt; line-height: 1.55; opacity: 0.9; max-width: 96mm; margin: 0 auto 3mm;" data-field="rsvpNote">
+            Kindly grace the occasion with your presence and blessings. No boxed gifts, please.
+          </p>
+          <div class="hashtag-pill" data-field="hashtag">#AnanyaWedsVikram</div>
+        </div>
+      </div>
+      <div class="page-number-tag">Page 03 &bull; RSVP</div>
+    </section>
+
+  </main>
+
+  <script src="../js/wedding-data.js"></script>
+  <script src="../js/template-engine.js"></script>
+</body>
+</html>

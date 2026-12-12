@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Royal Jaipur Palace — Wedding PDF Invitation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/base-pdf.css" />
+  <style>
+
+          :root {
+            --bg-primary: #4a0e1b;
+            --bg-soft: #fdf6e9;
+            --accent: #c89b42;
+            --accent-light: #f0d793;
+            --ink-light: #fdf6e9;
+            --ink-dark: #3a121b;
+          }
+          .pdf-page.page-cover { background: radial-gradient(circle at 50% 35%, #681728 0%, #3d0914 100%); color: var(--ink-light); }
+          .pdf-page.page-inner { background: #fbf4e6; color: var(--ink-dark); }
+          .pdf-page.page-rsvp  { background: linear-gradient(180deg, #4a0e1b 0%, #2e0710 100%); color: var(--ink-light); }
+          .page-content { padding: 24mm 17mm 16mm; text-align: center; justify-content: space-between; }
+          .blessing { font-family: 'Cormorant Garamond', serif; font-size: 11.5pt; letter-spacing: 0.12em; color: var(--accent-light); font-weight: 600; }
+          .crest { color: var(--accent-light); margin: 4mm auto 2mm; }
+          .host-line { font-size: 8.5pt; letter-spacing: 0.08em; text-transform: uppercase; opacity: 0.9; line-height: 1.5; max-width: 96mm; margin: 0 auto; }
+          .invite-line { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 12pt; color: var(--accent-light); margin: 2mm 0; }
+          .couple-names { font-family: 'Cinzel Decorative', serif; font-size: 23pt; line-height: 1.25; color: #f6e0a5; letter-spacing: 0.04em; margin: 2mm 0; }
+          .couple-amp { display: block; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 18pt; color: var(--accent); margin: 1mm 0; }
+          .date-ribbon { border-top: 1px solid rgba(200,155,66,0.55); border-bottom: 1px solid rgba(200,155,66,0.55); padding: 3.5mm 0; margin: 4mm 10mm; }
+          .date-main { font-family: 'Cinzel Decorative', serif; font-size: 11.5pt; color: #f6e0a5; letter-spacing: 0.09em; }
+          .date-sub { font-size: 8.5pt; letter-spacing: 0.14em; text-transform: uppercase; opacity: 0.85; margin-top: 1.5mm; }
+          .venue-box { font-size: 9pt; line-height: 1.5; opacity: 0.92; }
+          .venue-box strong { display: block; font-family: 'Cormorant Garamond', serif; font-size: 13pt; color: var(--accent-light); letter-spacing: 0.04em; }
+          .section-kicker { font-size: 8pt; letter-spacing: 0.25em; text-transform: uppercase; color: #9a6d20; font-weight: 600; }
+          .section-heading { font-family: 'Cinzel Decorative', serif; font-size: 18pt; color: #4a0e1b; margin: 2mm 0 1mm; }
+          .page-rsvp .section-kicker { color: var(--accent-light); }
+          .page-rsvp .section-heading { color: #f6e0a5; }
+          .events-wrap { display: flex; flex-direction: column; gap: 3.8mm; text-align: left; margin: 4mm 0; }
+          .event-card { background: rgba(255,255,255,0.78); border: 1px solid rgba(200,155,66,0.45); border-left: 3.5px solid #681728; border-radius: 6px; padding: 3.5mm 4.5mm; }
+          .event-card-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1mm; }
+          .event-name { font-family: 'Cormorant Garamond', serif; font-size: 13.5pt; font-weight: 700; color: #4a0e1b; }
+          .event-date-pill { font-size: 7.5pt; font-weight: 600; background: #4a0e1b; color: #f6e0a5; padding: 1mm 2.5mm; border-radius: 99px; letter-spacing: 0.05em; }
+          .event-card-meta { font-size: 8.5pt; color: #5c3a40; font-weight: 500; }
+          .event-attire { font-size: 7.8pt; color: #8c621c; font-style: italic; margin-top: 1mm; }
+          .family-block { background: rgba(255,255,255,0.06); border: 1px solid rgba(200,155,66,0.4); border-radius: 8px; padding: 5mm; margin: 3mm 0; }
+          .family-block h4 { font-family: 'Cormorant Garamond', serif; font-size: 13pt; color: #f6e0a5; margin: 0 0 1.5mm; }
+          .family-block p { font-size: 8.5pt; margin: 1mm 0; line-height: 1.5; opacity: 0.9; }
+          .hashtag-pill { display: inline-block; border: 1px solid var(--accent); padding: 1.8mm 5mm; border-radius: 999px; font-size: 8.5pt; letter-spacing: 0.14em; color: #f6e0a5; margin-top: 3mm; }
+        
+  </style>
+</head>
+<body data-default-blessing="|| Shri Ganeshaya Namah ||">
+
+  <!-- Screen-Only Floating Toolbar (Auto-Hidden in PDF Export) -->
+  <header class="pdf-toolbar no-print">
+    <div class="pdf-toolbar-title">
+      <span>Royal Jaipur Palace</span>
+      <span class="pdf-toolbar-badge">Royal Hindu &bull; 3-Page A5 PDF</span>
+    </div>
+    <div class="pdf-toolbar-actions">
+      <a href="../index.html" class="pdf-btn">&larr; All 12 Templates</a>
+      <button type="button" class="pdf-btn pdf-btn-primary" onclick="window.exportToPDF()">Save / Print as PDF</button>
+    </div>
+  </header>
+
+  <main class="pdf-document">
+
+    <!-- ===================== PAGE 1: COVER INVITATION ===================== -->
+    <section class="pdf-page page-cover">
+      <div class="page-layer-frame"><svg viewBox="0 0 560 794" preserveAspectRatio="none" width="100%" height="100%">
+      <defs>
+        <linearGradient id="goldGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#f2d68b"/>
+          <stop offset="50%" stop-color="#c89b42"/>
+          <stop offset="100%" stop-color="#8e6520"/>
+        </linearGradient>
+      </defs>
+      <rect x="16" y="16" width="528" height="762" fill="none" stroke="url(#goldGrad1)" stroke-width="2.2"/>
+      <rect x="24" y="24" width="512" height="746" fill="none" stroke="url(#goldGrad1)" stroke-width="0.9" stroke-dasharray="4 3"/>
+      <!-- Scalloped Rajasthani Jharokha Arch -->
+      <path d="M 52 752 L 52 210 Q 52 165 88 152 Q 86 118 124 114 Q 130 82 172 86 Q 190 54 235 66 Q 262 38 280 28 Q 298 38 325 66 Q 370 54 388 86 Q 430 82 436 114 Q 474 118 472 152 Q 508 165 508 210 L 508 752 Z"
+            fill="none" stroke="url(#goldGrad1)" stroke-width="2"/>
+      <path d="M 62 742 L 62 215 Q 62 175 96 162 Q 96 130 132 126 Q 138 96 178 98 Q 196 68 238 78 Q 264 52 280 42 Q 296 52 322 78 Q 364 68 382 98 Q 422 96 428 126 Q 464 130 464 162 Q 498 175 498 215 L 498 742 Z"
+            fill="none" stroke="url(#goldGrad1)" stroke-width="0.8" opacity="0.7"/>
+      <!-- Corner Medallions -->
+      <circle cx="34" cy="34" r="7" fill="url(#goldGrad1)" opacity="0.85"/>
+      <circle cx="526" cy="34" r="7" fill="url(#goldGrad1)" opacity="0.85"/>
+      <circle cx="34" cy="760" r="7" fill="url(#goldGrad1)" opacity="0.85"/>
+      <circle cx="526" cy="760" r="7" fill="url(#goldGrad1)" opacity="0.85"/>
+    </svg></div>
+      <div class="page-content">
+        
+        <div>
+          <div class="blessing" data-field="blessing">|| Shri Ganeshaya Namah ||</div>
+          <div class="crest"><svg width="78" height="44" viewBox="0 0 120 68" class="divider-svg">
+      <g fill="none" stroke="currentColor" stroke-width="1.6">
+        <path d="M60 10 C52 24, 48 38, 60 52 C72 38, 68 24, 60 10 Z" fill="currentColor" fill-opacity="0.18"/>
+        <path d="M60 52 C42 48, 30 34, 34 20 C44 26, 52 36, 60 52 Z" fill="currentColor" fill-opacity="0.12"/>
+        <path d="M60 52 C78 48, 90 34, 86 20 C76 26, 68 36, 60 52 Z" fill="currentColor" fill-opacity="0.12"/>
+        <path d="M60 52 C34 54, 18 46, 14 34 C28 36, 44 42, 60 52 Z"/>
+        <path d="M60 52 C86 54, 102 46, 106 34 C92 36, 76 42, 60 52 Z"/>
+        <line x1="8" y1="58" x2="112" y2="58" stroke-width="1" opacity="0.6"/>
+        <circle cx="60" cy="58" r="2.8" fill="currentColor"/>
+      </g>
+    </svg></div>
+        </div>
+        <div>
+          <p class="host-line" data-field="hostLine">With the divine blessings of Smt. &amp; Shri Rajeshwar Sharma</p>
+          <p class="invite-line" data-field="inviteLine">Cordially invite you to celebrate the auspicious wedding of</p>
+          <h1 class="couple-names">
+            <span data-field="brideName">Ananya</span>
+            <span class="couple-amp">&amp;</span>
+            <span data-field="groomName">Vikramaditya</span>
+          </h1>
+        </div>
+        <div>
+          <div class="date-ribbon">
+            <div class="date-main" data-field="weddingDate">Saturday, 12 December 2026</div>
+            <div class="date-sub" data-field="weddingTime">7:30 PM Onwards</div>
+          </div>
+          <div class="venue-box">
+            <strong data-field="venueName">Taj Falaknuma Palace</strong>
+            <span data-field="venueAddress">Engine Bowli, Falaknuma, Hyderabad, Telangana</span>
+          </div>
+        </div>
+        
+      </div>
+      <div class="page-number-tag">Page 01 &bull; Invitation</div>
+    </section>
+
+    <!-- ===================== PAGE 2: WEDDING ITINERARY ===================== -->
+    <section class="pdf-page page-inner">
+      <div class="page-layer-frame"><svg viewBox="0 0 560 794" preserveAspectRatio="none" width="100%" height="100%">
+      <defs>
+        <linearGradient id="goldGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#f2d68b"/>
+          <stop offset="50%" stop-color="#c89b42"/>
+          <stop offset="100%" stop-color="#8e6520"/>
+        </linearGradient>
+      </defs>
+      <rect x="16" y="16" width="528" height="762" fill="none" stroke="url(#goldGrad1)" stroke-width="2.2"/>
+      <rect x="24" y="24" width="512" height="746" fill="none" stroke="url(#goldGrad1)" stroke-width="0.9" stroke-dasharray="4 3"/>
+      <!-- Scalloped Rajasthani Jharokha Arch -->
+      <path d="M 52 752 L 52 210 Q 52 165 88 152 Q 86 118 124 114 Q 130 82 172 86 Q 190 54 235 66 Q 262 38 280 28 Q 298 38 325 66 Q 370 54 388 86 Q 430 82 436 114 Q 474 118 472 152 Q 508 165 508 210 L 508 752 Z"
+            fill="none" stroke="url(#goldGrad1)" stroke-width="2"/>
+      <path d="M 62 742 L 62 215 Q 62 175 96 162 Q 96 130 132 126 Q 138 96 178 98 Q 196 68 238 78 Q 264 52 280 42 Q 296 52 322 78 Q 364 68 382 98 Q 422 96 428 126 Q 464 130 464 162 Q 498 175 498 215 L 498 742 Z"
+            fill="none" stroke="url(#goldGrad1)" stroke-width="0.8" opacity="0.7"/>
+      <!-- Corner Medallions -->
+      <circle cx="34" cy="34" r="7" fill="url(#goldGrad1)" opacity="0.85"/>
+      <circle cx="526" cy="34" r="7" fill="url(#goldGrad1)" opacity="0.85"/>
+      <circle cx="34" cy="760" r="7" fill="url(#goldGrad1)" opacity="0.85"/>
+      <circle cx="526" cy="760" r="7" fill="url(#goldGrad1)" opacity="0.85"/>
+    </svg></div>
+      <div class="page-content">
+        <div>
+          <div class="section-kicker">Celebration Schedule</div>
+          <h2 class="section-heading">Wedding Festivities</h2>
+          <div style="font-size: 8.5pt; opacity: 0.8;" data-field="coupleFull">Ananya &amp; Vikramaditya</div>
+        </div>
+
+        <div class="events-wrap" data-events-list data-events-layout="cards"></div>
+
+        <div class="venue-box">
+          <strong style="font-size: 9.5pt;">Dress Code</strong>
+          <span data-field="dressCode">Royal Indian Ethnic &amp; Festive Pastels</span>
+        </div>
+      </div>
+      <div class="page-number-tag">Page 02 &bull; Itinerary</div>
+    </section>
+
+    <!-- ===================== PAGE 3: FAMILY, VENUE & RSVP ===================== -->
+    <section class="pdf-page page-rsvp">
+      <div class="page-layer-frame"><svg viewBox="0 0 560 794" preserveAspectRatio="none" width="100%" height="100%">
+      <defs>
+        <linearGradient id="goldGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#f2d68b"/>
+          <stop offset="50%" stop-color="#c89b42"/>
+          <stop offset="100%" stop-color="#8e6520"/>
+        </linearGradient>
+      </defs>
+      <rect x="16" y="16" width="528" height="762" fill="none" stroke="url(#goldGrad1)" stroke-width="2.2"/>
+      <rect x="24" y="24" width="512" height="746" fill="none" stroke="url(#goldGrad1)" stroke-width="0.9" stroke-dasharray="4 3"/>
+      <!-- Scalloped Rajasthani Jharokha Arch -->
+      <path d="M 52 752 L 52 210 Q 52 165 88 152 Q 86 118 124 114 Q 130 82 172 86 Q 190 54 235 66 Q 262 38 280 28 Q 298 38 325 66 Q 370 54 388 86 Q 430 82 436 114 Q 474 118 472 152 Q 508 165 508 210 L 508 752 Z"
+            fill="none" stroke="url(#goldGrad1)" stroke-width="2"/>
+      <path d="M 62 742 L 62 215 Q 62 175 96 162 Q 96 130 132 126 Q 138 96 178 98 Q 196 68 238 78 Q 264 52 280 42 Q 296 52 322 78 Q 364 68 382 98 Q 422 96 428 126 Q 464 130 464 162 Q 498 175 498 215 L 498 742 Z"
+            fill="none" stroke="url(#goldGrad1)" stroke-width="0.8" opacity="0.7"/>
+      <!-- Corner Medallions -->
+      <circle cx="34" cy="34" r="7" fill="url(#goldGrad1)" opacity="0.85"/>
+      <circle cx="526" cy="34" r="7" fill="url(#goldGrad1)" opacity="0.85"/>
+      <circle cx="34" cy="760" r="7" fill="url(#goldGrad1)" opacity="0.85"/>
+      <circle cx="526" cy="760" r="7" fill="url(#goldGrad1)" opacity="0.85"/>
+    </svg></div>
+      <div class="page-content">
+        <div>
+          <div class="section-kicker">With Love &amp; Warmth</div>
+          <h2 class="section-heading" data-field="rsvpTitle">RSVP &amp; Best Compliments</h2>
+        </div>
+
+        <div>
+          <div class="family-block">
+            <h4 data-field="brideFull">Ananya Sharma</h4>
+            <p data-field="brideParents">Daughter of Smt. Meera &amp; Shri Rajeshwar Sharma</p>
+          </div>
+          <div class="family-block">
+            <h4 data-field="groomFull">Vikramaditya Kapoor</h4>
+            <p data-field="groomParents">Son of Smt. Sunita &amp; Shri Arvind Kapoor</p>
+          </div>
+          <div class="family-block">
+            <h4>Venue &amp; Contact</h4>
+            <p><strong data-field="venueName">Taj Falaknuma Palace</strong></p>
+            <p data-field="venueAddress">Engine Bowli, Falaknuma, Hyderabad, Telangana</p>
+            <p style="margin-top: 2mm; font-weight: 600;" data-field="rsvpPhone">+91 98480 12345 | +91 98490 67890</p>
+          </div>
+        </div>
+
+        <div>
+          <p style="font-size: 8.3pt; line-height: 1.55; opacity: 0.9; max-width: 96mm; margin: 0 auto 3mm;" data-field="rsvpNote">
+            Kindly grace the occasion with your presence and blessings. No boxed gifts, please.
+          </p>
+          <div class="hashtag-pill" data-field="hashtag">#AnanyaWedsVikram</div>
+        </div>
+      </div>
+      <div class="page-number-tag">Page 03 &bull; RSVP</div>
+    </section>
+
+  </main>
+
+  <script src="../js/wedding-data.js"></script>
+  <script src="../js/template-engine.js"></script>
+</body>
+</html>

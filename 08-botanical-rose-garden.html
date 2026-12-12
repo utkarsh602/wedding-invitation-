@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rose Garden Botanical — Wedding PDF Invitation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Great+Vibes&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/base-pdf.css" />
+  <style>
+
+          .pdf-page { background: #fcf6f6; color: #362c2e; }
+          .page-content { padding: 22mm 16mm 18mm; text-align: center; justify-content: space-between; }
+          .blessing { font-size: 8.2pt; letter-spacing: 0.24em; text-transform: uppercase; color: #4a6b5d; font-weight: 600; }
+          .host-line { font-family: 'Cormorant Garamond', serif; font-size: 11pt; color: #5c4c4f; line-height: 1.5; }
+          .invite-line { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 12pt; color: #b76e79; }
+          .couple-names { font-family: 'Great Vibes', cursive; font-size: 36pt; color: #9c4f5c; line-height: 1.1; font-weight: 400; }
+          .couple-amp { display: block; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 18pt; color: #4a6b5d; margin: 0.5mm 0; }
+          .date-ribbon { border-top: 1px solid #ddb8be; border-bottom: 1px solid #ddb8be; padding: 3.5mm 0; margin: 2mm 14mm; }
+          .date-main { font-family: 'Cormorant Garamond', serif; font-size: 14pt; font-weight: 600; color: #362c2e; letter-spacing: 0.08em; }
+          .date-sub { font-size: 7.8pt; letter-spacing: 0.2em; text-transform: uppercase; color: #4a6b5d; margin-top: 1mm; }
+          .venue-box { font-size: 8.5pt; color: #5c4c4f; line-height: 1.55; }
+          .venue-box strong { display: block; font-family: 'Cormorant Garamond', serif; font-size: 13pt; color: #362c2e; }
+          .section-kicker { font-size: 7.6pt; letter-spacing: 0.25em; text-transform: uppercase; color: #4a6b5d; font-weight: 600; }
+          .section-heading { font-family: 'Great Vibes', cursive; font-size: 28pt; color: #9c4f5c; margin: 0; font-weight: 400; }
+          .events-wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 3.8mm; text-align: left; margin: 2mm 0; }
+          .event-grid-item { background: #ffffff; border: 1px solid #ecd5d9; border-radius: 10px; padding: 4mm; }
+          .event-index { font-family: 'Cormorant Garamond', serif; font-size: 13pt; font-style: italic; color: #b76e79; }
+          .event-name { font-family: 'Cormorant Garamond', serif; font-size: 13pt; font-weight: 700; color: #362c2e; margin: 0.5mm 0; }
+          .event-meta { font-size: 7.5pt; font-weight: 600; color: #4a6b5d; text-transform: uppercase; letter-spacing: 0.05em; }
+          .event-venue { font-size: 8pt; color: #5c4c4f; margin-top: 1.2mm; }
+          .event-attire { font-size: 7.3pt; color: #b76e79; margin-top: 1mm; font-style: italic; }
+          .family-block { background: #ffffff; border: 1px solid #ecd5d9; border-radius: 10px; padding: 4.5mm; margin: 2.5mm 0; }
+          .family-block h4 { font-family: 'Cormorant Garamond', serif; font-size: 13pt; color: #9c4f5c; margin: 0 0 1mm; }
+          .family-block p { font-size: 8.3pt; color: #5c4c4f; margin: 1mm 0; line-height: 1.5; }
+          .hashtag-pill { display: inline-block; background: #4a6b5d; color: #fff; padding: 1.8mm 5.5mm; border-radius: 999px; font-size: 8pt; letter-spacing: 0.14em; }
+        
+  </style>
+</head>
+<body data-default-blessing="Together with their families">
+
+  <!-- Screen-Only Floating Toolbar (Auto-Hidden in PDF Export) -->
+  <header class="pdf-toolbar no-print">
+    <div class="pdf-toolbar-title">
+      <span>Rose Garden Botanical</span>
+      <span class="pdf-toolbar-badge">Floral Pastel &bull; 3-Page A5 PDF</span>
+    </div>
+    <div class="pdf-toolbar-actions">
+      <a href="../index.html" class="pdf-btn">&larr; All 12 Templates</a>
+      <button type="button" class="pdf-btn pdf-btn-primary" onclick="window.exportToPDF()">Save / Print as PDF</button>
+    </div>
+  </header>
+
+  <main class="pdf-document">
+
+    <!-- ===================== PAGE 1: COVER INVITATION ===================== -->
+    <section class="pdf-page page-cover">
+      <div class="page-layer-frame"><svg viewBox="0 0 560 794" preserveAspectRatio="none" width="100%" height="100%">
+      <rect x="26" y="26" width="508" height="742" fill="none" stroke="#d4aeb4" stroke-width="1.2"/>
+      <!-- Top-Left Watercolor Rose & Sage Leaves -->
+      <g opacity="0.88">
+        <path d="M26 150 Q78 96 155 44" fill="none" stroke="#4a6b5d" stroke-width="1.8"/>
+        <ellipse cx="64" cy="112" rx="18" ry="8" transform="rotate(-40 64 112)" fill="#7d9d8e" opacity="0.55"/>
+        <ellipse cx="105" cy="76" rx="18" ry="8" transform="rotate(-25 105 76)" fill="#7d9d8e" opacity="0.55"/>
+        <ellipse cx="48" cy="78" rx="15" ry="7" transform="rotate(20 48 78)" fill="#5d7e6f" opacity="0.5"/>
+        <circle cx="62" cy="64" r="22" fill="#e8b8bf" opacity="0.75"/>
+        <circle cx="62" cy="64" r="13" fill="#d28c96" opacity="0.75"/>
+        <circle cx="62" cy="64" r="6" fill="#b76e79"/>
+        <circle cx="104" cy="48" r="12" fill="#f0cdd2" opacity="0.85"/>
+        <circle cx="44" cy="108" r="11" fill="#e2a5ae" opacity="0.75"/>
+      </g>
+      <!-- Bottom-Right Mirrored Botanical Cluster -->
+      <g transform="translate(560,794) rotate(180)" opacity="0.88">
+        <path d="M26 150 Q78 96 155 44" fill="none" stroke="#4a6b5d" stroke-width="1.8"/>
+        <ellipse cx="64" cy="112" rx="18" ry="8" transform="rotate(-40 64 112)" fill="#7d9d8e" opacity="0.55"/>
+        <ellipse cx="105" cy="76" rx="18" ry="8" transform="rotate(-25 105 76)" fill="#7d9d8e" opacity="0.55"/>
+        <circle cx="62" cy="64" r="22" fill="#e8b8bf" opacity="0.75"/>
+        <circle cx="62" cy="64" r="13" fill="#d28c96" opacity="0.75"/>
+        <circle cx="62" cy="64" r="6" fill="#b76e79"/>
+        <circle cx="104" cy="48" r="12" fill="#f0cdd2" opacity="0.85"/>
+      </g>
+    </svg></div>
+      <div class="page-content">
+        
+        <div>
+          <div class="blessing" data-field="blessing">Together with their families</div>
+          
+        </div>
+        <div>
+          <p class="host-line" data-field="hostLine">With the divine blessings of Smt. &amp; Shri Rajeshwar Sharma</p>
+          <p class="invite-line" data-field="inviteLine">Cordially invite you to celebrate the auspicious wedding of</p>
+          <h1 class="couple-names">
+            <span data-field="brideName">Ananya</span>
+            <span class="couple-amp">&amp;</span>
+            <span data-field="groomName">Vikramaditya</span>
+          </h1>
+        </div>
+        <div>
+          <div class="date-ribbon">
+            <div class="date-main" data-field="weddingDate">Saturday, 12 December 2026</div>
+            <div class="date-sub" data-field="weddingTime">7:30 PM Onwards</div>
+          </div>
+          <div class="venue-box">
+            <strong data-field="venueName">Taj Falaknuma Palace</strong>
+            <span data-field="venueAddress">Engine Bowli, Falaknuma, Hyderabad, Telangana</span>
+          </div>
+        </div>
+        
+      </div>
+      <div class="page-number-tag">Page 01 &bull; Invitation</div>
+    </section>
+
+    <!-- ===================== PAGE 2: WEDDING ITINERARY ===================== -->
+    <section class="pdf-page page-inner">
+      <div class="page-layer-frame"><svg viewBox="0 0 560 794" preserveAspectRatio="none" width="100%" height="100%">
+      <rect x="26" y="26" width="508" height="742" fill="none" stroke="#d4aeb4" stroke-width="1.2"/>
+      <!-- Top-Left Watercolor Rose & Sage Leaves -->
+      <g opacity="0.88">
+        <path d="M26 150 Q78 96 155 44" fill="none" stroke="#4a6b5d" stroke-width="1.8"/>
+        <ellipse cx="64" cy="112" rx="18" ry="8" transform="rotate(-40 64 112)" fill="#7d9d8e" opacity="0.55"/>
+        <ellipse cx="105" cy="76" rx="18" ry="8" transform="rotate(-25 105 76)" fill="#7d9d8e" opacity="0.55"/>
+        <ellipse cx="48" cy="78" rx="15" ry="7" transform="rotate(20 48 78)" fill="#5d7e6f" opacity="0.5"/>
+        <circle cx="62" cy="64" r="22" fill="#e8b8bf" opacity="0.75"/>
+        <circle cx="62" cy="64" r="13" fill="#d28c96" opacity="0.75"/>
+        <circle cx="62" cy="64" r="6" fill="#b76e79"/>
+        <circle cx="104" cy="48" r="12" fill="#f0cdd2" opacity="0.85"/>
+        <circle cx="44" cy="108" r="11" fill="#e2a5ae" opacity="0.75"/>
+      </g>
+      <!-- Bottom-Right Mirrored Botanical Cluster -->
+      <g transform="translate(560,794) rotate(180)" opacity="0.88">
+        <path d="M26 150 Q78 96 155 44" fill="none" stroke="#4a6b5d" stroke-width="1.8"/>
+        <ellipse cx="64" cy="112" rx="18" ry="8" transform="rotate(-40 64 112)" fill="#7d9d8e" opacity="0.55"/>
+        <ellipse cx="105" cy="76" rx="18" ry="8" transform="rotate(-25 105 76)" fill="#7d9d8e" opacity="0.55"/>
+        <circle cx="62" cy="64" r="22" fill="#e8b8bf" opacity="0.75"/>
+        <circle cx="62" cy="64" r="13" fill="#d28c96" opacity="0.75"/>
+        <circle cx="62" cy="64" r="6" fill="#b76e79"/>
+        <circle cx="104" cy="48" r="12" fill="#f0cdd2" opacity="0.85"/>
+      </g>
+    </svg></div>
+      <div class="page-content">
+        <div>
+          <div class="section-kicker">Celebration Schedule</div>
+          <h2 class="section-heading">Wedding Festivities</h2>
+          <div style="font-size: 8.5pt; opacity: 0.8;" data-field="coupleFull">Ananya &amp; Vikramaditya</div>
+        </div>
+
+        <div class="events-wrap" data-events-list data-events-layout="grid"></div>
+
+        <div class="venue-box">
+          <strong style="font-size: 9.5pt;">Dress Code</strong>
+          <span data-field="dressCode">Royal Indian Ethnic &amp; Festive Pastels</span>
+        </div>
+      </div>
+      <div class="page-number-tag">Page 02 &bull; Itinerary</div>
+    </section>
+
+    <!-- ===================== PAGE 3: FAMILY, VENUE & RSVP ===================== -->
+    <section class="pdf-page page-rsvp">
+      <div class="page-layer-frame"><svg viewBox="0 0 560 794" preserveAspectRatio="none" width="100%" height="100%">
+      <rect x="26" y="26" width="508" height="742" fill="none" stroke="#d4aeb4" stroke-width="1.2"/>
+      <!-- Top-Left Watercolor Rose & Sage Leaves -->
+      <g opacity="0.88">
+        <path d="M26 150 Q78 96 155 44" fill="none" stroke="#4a6b5d" stroke-width="1.8"/>
+        <ellipse cx="64" cy="112" rx="18" ry="8" transform="rotate(-40 64 112)" fill="#7d9d8e" opacity="0.55"/>
+        <ellipse cx="105" cy="76" rx="18" ry="8" transform="rotate(-25 105 76)" fill="#7d9d8e" opacity="0.55"/>
+        <ellipse cx="48" cy="78" rx="15" ry="7" transform="rotate(20 48 78)" fill="#5d7e6f" opacity="0.5"/>
+        <circle cx="62" cy="64" r="22" fill="#e8b8bf" opacity="0.75"/>
+        <circle cx="62" cy="64" r="13" fill="#d28c96" opacity="0.75"/>
+        <circle cx="62" cy="64" r="6" fill="#b76e79"/>
+        <circle cx="104" cy="48" r="12" fill="#f0cdd2" opacity="0.85"/>
+        <circle cx="44" cy="108" r="11" fill="#e2a5ae" opacity="0.75"/>
+      </g>
+      <!-- Bottom-Right Mirrored Botanical Cluster -->
+      <g transform="translate(560,794) rotate(180)" opacity="0.88">
+        <path d="M26 150 Q78 96 155 44" fill="none" stroke="#4a6b5d" stroke-width="1.8"/>
+        <ellipse cx="64" cy="112" rx="18" ry="8" transform="rotate(-40 64 112)" fill="#7d9d8e" opacity="0.55"/>
+        <ellipse cx="105" cy="76" rx="18" ry="8" transform="rotate(-25 105 76)" fill="#7d9d8e" opacity="0.55"/>
+        <circle cx="62" cy="64" r="22" fill="#e8b8bf" opacity="0.75"/>
+        <circle cx="62" cy="64" r="13" fill="#d28c96" opacity="0.75"/>
+        <circle cx="62" cy="64" r="6" fill="#b76e79"/>
+        <circle cx="104" cy="48" r="12" fill="#f0cdd2" opacity="0.85"/>
+      </g>
+    </svg></div>
+      <div class="page-content">
+        <div>
+          <div class="section-kicker">With Love &amp; Warmth</div>
+          <h2 class="section-heading" data-field="rsvpTitle">RSVP &amp; Best Compliments</h2>
+        </div>
+
+        <div>
+          <div class="family-block">
+            <h4 data-field="brideFull">Ananya Sharma</h4>
+            <p data-field="brideParents">Daughter of Smt. Meera &amp; Shri Rajeshwar Sharma</p>
+          </div>
+          <div class="family-block">
+            <h4 data-field="groomFull">Vikramaditya Kapoor</h4>
+            <p data-field="groomParents">Son of Smt. Sunita &amp; Shri Arvind Kapoor</p>
+          </div>
+          <div class="family-block">
+            <h4>Venue &amp; Contact</h4>
+            <p><strong data-field="venueName">Taj Falaknuma Palace</strong></p>
+            <p data-field="venueAddress">Engine Bowli, Falaknuma, Hyderabad, Telangana</p>
+            <p style="margin-top: 2mm; font-weight: 600;" data-field="rsvpPhone">+91 98480 12345 | +91 98490 67890</p>
+          </div>
+        </div>
+
+        <div>
+          <p style="font-size: 8.3pt; line-height: 1.55; opacity: 0.9; max-width: 96mm; margin: 0 auto 3mm;" data-field="rsvpNote">
+            Kindly grace the occasion with your presence and blessings. No boxed gifts, please.
+          </p>
+          <div class="hashtag-pill" data-field="hashtag">#AnanyaWedsVikram</div>
+        </div>
+      </div>
+      <div class="page-number-tag">Page 03 &bull; RSVP</div>
+    </section>
+
+  </main>
+
+  <script src="../js/wedding-data.js"></script>
+  <script src="../js/template-engine.js"></script>
+</body>
+</html>

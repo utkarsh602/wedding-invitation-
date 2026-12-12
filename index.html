@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>12 Wedding Invitation PDF Templates — Live Studio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/studio.css" />
+</head>
+<body>
+
+  <header class="studio-header">
+    <div class="brand">
+      <h1>ShubhPDF Studio &mdash; 12 Wedding Card Templates</h1>
+      <p>Print-exact 3-page A5 (148mm &times; 210mm) HTML/CSS/JS templates ready for Save-as-PDF &amp; Puppeteer</p>
+    </div>
+    <div class="filter-bar" id="filterBar"></div>
+  </header>
+
+  <div class="studio-layout">
+    <!-- Left Live Customizer Form -->
+    <aside class="editor-sidebar">
+      <h2>Customize Details Live</h2>
+      <p style="font-size: 12px; color: #9c9285; margin: -6px 0 14px; line-height: 1.45;">
+        Changes sync automatically across all 12 templates via localStorage &amp; live preview.
+      </p>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="f_brideName">Bride Name</label>
+          <input id="f_brideName" type="text" />
+        </div>
+        <div class="form-group">
+          <label for="f_groomName">Groom Name</label>
+          <input id="f_groomName" type="text" />
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="f_weddingDate">Wedding Date</label>
+        <input id="f_weddingDate" type="text" />
+      </div>
+
+      <div class="form-group">
+        <label for="f_weddingTime">Time / Muhurtham</label>
+        <input id="f_weddingTime" type="text" />
+      </div>
+
+      <div class="form-group">
+        <label for="f_venueName">Venue Name</label>
+        <input id="f_venueName" type="text" />
+      </div>
+
+      <div class="form-group">
+        <label for="f_venueAddress">Venue Address</label>
+        <input id="f_venueAddress" type="text" />
+      </div>
+
+      <div class="form-group">
+        <label for="f_hostLine">Host Blessing Line</label>
+        <input id="f_hostLine" type="text" />
+      </div>
+
+      <div class="form-group">
+        <label for="f_brideParents">Bride's Parents</label>
+        <input id="f_brideParents" type="text" />
+      </div>
+
+      <div class="form-group">
+        <label for="f_groomParents">Groom's Parents</label>
+        <input id="f_groomParents" type="text" />
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="f_rsvpPhone">RSVP Phone</label>
+          <input id="f_rsvpPhone" type="text" />
+        </div>
+        <div class="form-group">
+          <label for="f_hashtag">Hashtag</label>
+          <input id="f_hashtag" type="text" />
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="f_dressCode">Dress Code</label>
+        <input id="f_dressCode" type="text" />
+      </div>
+
+      <div class="sidebar-actions">
+        <button type="button" class="btn" id="resetBtn">Reset Defaults</button>
+      </div>
+    </aside>
+
+    <!-- Right 12-Template Gallery -->
+    <main class="workspace">
+      <div class="template-grid" id="templateGrid"></div>
+    </main>
+  </div>
+
+  <!-- Full-Screen Live Preview & PDF Export Modal -->
+  <div class="preview-modal" id="previewModal">
+    <div class="modal-bar">
+      <div>
+        <strong id="modalTitle" style="color: #f5d88b; font-size: 15px;">Template Preview</strong>
+        <span style="font-size: 12px; color: #a79d90; margin-left: 10px;">Tip: In Print dialog, enable &ldquo;Background graphics&rdquo; &amp; set Margins to &ldquo;None&rdquo;</span>
+      </div>
+      <div style="display: flex; gap: 10px;">
+        <a id="modalOpenTab" href="#" target="_blank" class="btn" style="flex:none; padding:8px 14px;">Open Standalone HTML</a>
+        <button type="button" id="modalPrintBtn" class="btn btn-gold" style="flex:none; padding:8px 16px;">Export / Save as PDF</button>
+        <button type="button" id="modalCloseBtn" class="btn" style="flex:none; padding:8px 14px;">Close &times;</button>
+      </div>
+    </div>
+    <iframe id="previewFrame" class="modal-iframe" title="Wedding Invitation PDF Preview"></iframe>
+  </div>
+
+  <script src="js/wedding-data.js"></script>
+  <script>
+    const TEMPLATES = [
+  {
+    "slug": "01-royal-jaipur-palace",
+    "name": "Royal Jaipur Palace",
+    "category": "Royal Hindu",
+    "tags": [
+      "Maroon & Gold",
+      "Jharokha Arch",
+      "North Indian"
+    ],
+    "swatch": [
+      "#4a0e1b",
+      "#c89b42",
+      "#fdf6e9"
+    ]
+  },
+  {
+    "slug": "02-tirumala-south-indian",
+    "name": "Tirumala Temple Gold",
+    "category": "South Indian",
+    "tags": [
+      "Kanjeevaram Green",
+      "Temple Gopuram",
+      "Muhurtham"
+    ],
+    "swatch": [
+      "#0d3b2e",
+      "#d4a017",
+      "#fff9ec"
+    ]
+  },
+  {
+    "slug": "03-udaipur-ivory-lotus",
+    "name": "Udaipur Ivory Lotus",
+    "category": "Luxury Destination",
+    "tags": [
+      "Ivory & Pichwai",
+      "Lotus Art",
+      "Pastel Luxury"
+    ],
+    "swatch": [
+      "#fbf8f3",
+      "#2f4f4f",
+      "#d98a8c"
+    ]
+  },
+  {
+    "slug": "04-shaahi-anand-karaj",
+    "name": "Shaahi Anand Karaj",
+    "category": "Punjabi & Sikh",
+    "tags": [
+      "Royal Navy & Gold",
+      "Gurudwara Dome",
+      "Punjabi"
+    ],
+    "swatch": [
+      "#12203a",
+      "#d9a84e",
+      "#f7efe1"
+    ]
+  },
+  {
+    "slug": "05-nikaah-emerald-mughal",
+    "name": "Nikaah Emerald Mughal",
+    "category": "Nikaah & Walima",
+    "tags": [
+      "Mughal Emerald",
+      "Geometric Lattice",
+      "Nikaah"
+    ],
+    "swatch": [
+      "#0a2e25",
+      "#c9a45c",
+      "#f4f8f5"
+    ]
+  },
+  {
+    "slug": "06-bengali-alpana-sindoor",
+    "name": "Bangla Alpana & Sindoor",
+    "category": "Bengali Biye",
+    "tags": [
+      "Sindoor Red",
+      "Alpana Art",
+      "Subho Bibaho"
+    ],
+    "swatch": [
+      "#a61c1c",
+      "#c5892f",
+      "#fdf5e6"
+    ]
+  },
+  {
+    "slug": "07-maharashtrian-paithani",
+    "name": "Peshwai Paithani Silk",
+    "category": "Maharashtrian",
+    "tags": [
+      "Paithani Purple",
+      "Gold Zari",
+      "Lagna Sohala"
+    ],
+    "swatch": [
+      "#3b113c",
+      "#0e5a5a",
+      "#d9a53b"
+    ]
+  },
+  {
+    "slug": "08-botanical-rose-garden",
+    "name": "Rose Garden Botanical",
+    "category": "Floral Pastel",
+    "tags": [
+      "Blush Rose",
+      "Botanical",
+      "Day Wedding"
+    ],
+    "swatch": [
+      "#fcf4f4",
+      "#b76e79",
+      "#4a6b5d"
+    ]
+  },
+  {
+    "slug": "09-midnight-celestial-gold",
+    "name": "Midnight Celestial Gold",
+    "category": "Modern Luxury",
+    "tags": [
+      "Starry Indigo",
+      "Gold Foil",
+      "Sangeet & Cocktail"
+    ],
+    "swatch": [
+      "#0b1021",
+      "#e5c16c",
+      "#f2ece1"
+    ]
+  },
+  {
+    "slug": "10-art-deco-gatsby",
+    "name": "Art Deco Velvet Gold",
+    "category": "Modern Luxury",
+    "tags": [
+      "Black & Gold",
+      "1920s Gatsby",
+      "Reception"
+    ],
+    "swatch": [
+      "#181615",
+      "#d4af37",
+      "#f8f4ec"
+    ]
+  },
+  {
+    "slug": "11-christian-chapel-ivory",
+    "name": "Chapel Lace & Pearl",
+    "category": "Christian Wedding",
+    "tags": [
+      "Ivory & Dusty Blue",
+      "Church Arch",
+      "Holy Matrimony"
+    ],
+    "swatch": [
+      "#ffffff",
+      "#3d5a80",
+      "#c4a46b"
+    ]
+  },
+  {
+    "slug": "12-modern-editorial-minimal",
+    "name": "Modern Editorial Minimal",
+    "category": "Minimalist",
+    "tags": [
+      "Vogue Editorial",
+      "Alabaster & Ink",
+      "Typography"
+    ],
+    "swatch": [
+      "#f7f5f0",
+      "#1a1a1a",
+      "#a85a3a"
+    ]
+  }
+];
+    const FIELD_IDS = [
+      "brideName", "groomName", "weddingDate", "weddingTime", "venueName",
+      "venueAddress", "hostLine", "brideParents", "groomParents",
+      "rsvpPhone", "hashtag", "dressCode"
+    ];
+
+    let activeCategory = "All";
+    let currentData = window.loadWeddingData();
+
+    function syncFormFromData() {
+      FIELD_IDS.forEach((key) => {
+        const el = document.getElementById("f_" + key);
+        if (el) el.value = currentData[key] || "";
+      });
+    }
+
+    function saveDataFromForm() {
+      FIELD_IDS.forEach((key) => {
+        const el = document.getElementById("f_" + key);
+        if (el) currentData[key] = el.value;
+      });
+      try {
+        localStorage.setItem(window.WEDDING_STORAGE_KEY, JSON.stringify(currentData));
+      } catch (e) {}
+      const frame = document.getElementById("previewFrame");
+      if (frame && frame.contentWindow) {
+        frame.contentWindow.postMessage({ type: "UPDATE_WEDDING_DATA", payload: currentData }, "*");
+      }
+    }
+
+    FIELD_IDS.forEach((key) => {
+      const el = document.getElementById("f_" + key);
+      if (el) el.addEventListener("input", saveDataFromForm);
+    });
+
+    document.getElementById("resetBtn").addEventListener("click", () => {
+      try { localStorage.removeItem(window.WEDDING_STORAGE_KEY); } catch (e) {}
+      currentData = JSON.parse(JSON.stringify(window.DEFAULT_WEDDING_DATA));
+      syncFormFromData();
+      saveDataFromForm();
+    });
+
+    function renderFilters() {
+      const cats = ["All", ...new Set(TEMPLATES.map((t) => t.category))];
+      const bar = document.getElementById("filterBar");
+      bar.innerHTML = cats
+        .map((c) => `<button class="filter-pill ${c === activeCategory ? 'active' : ''}" data-cat="${c}">${c}</button>`)
+        .join("");
+      bar.querySelectorAll(".filter-pill").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          activeCategory = btn.getAttribute("data-cat");
+          renderFilters();
+          renderGrid();
+        });
+      });
+    }
+
+    function openPreview(tpl) {
+      const url = "templates/" + tpl.slug + ".html";
+      const modal = document.getElementById("previewModal");
+      const frame = document.getElementById("previewFrame");
+      document.getElementById("modalTitle").textContent = tpl.name + " (" + tpl.category + ")";
+      document.getElementById("modalOpenTab").href = url;
+      frame.src = url;
+      frame.onload = function () {
+        frame.contentWindow.postMessage({ type: "UPDATE_WEDDING_DATA", payload: currentData }, "*");
+      };
+      modal.classList.add("open");
+    }
+
+    function renderGrid() {
+      const grid = document.getElementById("templateGrid");
+      const list = activeCategory === "All"
+        ? TEMPLATES
+        : TEMPLATES.filter((t) => t.category === activeCategory);
+
+      grid.innerHTML = list.map((t, i) => {
+        const bg = `linear-gradient(135deg, ${t.swatch[0]} 0%, ${t.swatch[1]} 100%)`;
+        const swatches = t.swatch.map((c) => `<span class="swatch-dot" style="background:${c}"></span>`).join("");
+        const tags = t.tags.map((tg) => `<span class="tpl-tag">${tg}</span>`).join("");
+        return `
+          <article class="tpl-card">
+            <div class="tpl-preview-box" style="background:${bg}">
+              <div class="tpl-swatches">${swatches}</div>
+              <div class="tpl-cat" style="color:#fff; text-shadow:0 1px 4px rgba(0,0,0,0.45)">${t.category}</div>
+            </div>
+            <div class="tpl-body">
+              <div>
+                <h3 class="tpl-title">${t.name}</h3>
+                <div class="tpl-tags">${tags}</div>
+              </div>
+              <div class="tpl-card-actions">
+                <button type="button" class="btn btn-gold" data-preview="${t.slug}">Preview &amp; PDF</button>
+                <a href="templates/${t.slug}.html" target="_blank" class="btn">Open</a>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join("");
+
+      grid.querySelectorAll("[data-preview]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const tpl = TEMPLATES.find((x) => x.slug === btn.getAttribute("data-preview"));
+          if (tpl) openPreview(tpl);
+        });
+      });
+    }
+
+    document.getElementById("modalCloseBtn").addEventListener("click", () => {
+      document.getElementById("previewModal").classList.remove("open");
+      document.getElementById("previewFrame").src = "about:blank";
+    });
+
+    document.getElementById("modalPrintBtn").addEventListener("click", () => {
+      const frame = document.getElementById("previewFrame");
+      if (frame && frame.contentWindow) {
+        frame.contentWindow.postMessage({ type: "PRINT_PDF" }, "*");
+      }
+    });
+
+    syncFormFromData();
+    renderFilters();
+    renderGrid();
+  </script>
+</body>
+</html>

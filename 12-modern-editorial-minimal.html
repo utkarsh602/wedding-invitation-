@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Modern Editorial Minimal — Wedding PDF Invitation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,500;0,700;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/base-pdf.css" />
+  <style>
+
+          .pdf-page { background: #f7f5f0; color: #1a1a1a; font-family: 'Inter', sans-serif; }
+          .page-content { padding: 16mm 14mm 15mm; text-align: left; justify-content: space-between; }
+          .editorial-top-bar { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #1a1a1a; padding-bottom: 2.5mm; font-size: 7.2pt; letter-spacing: 0.22em; text-transform: uppercase; font-weight: 600; }
+          .blessing { font-size: 7.4pt; letter-spacing: 0.24em; text-transform: uppercase; color: #a85a3a; font-weight: 600; }
+          .monogram-stamp { width: 22mm; height: 22mm; border: 1px solid #1a1a1a; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-family: 'Bodoni Moda', serif; font-size: 13pt; margin: 2mm 0; }
+          .host-line { font-size: 8pt; letter-spacing: 0.06em; color: #524e48; line-height: 1.55; max-width: 95mm; }
+          .invite-line { font-family: 'Bodoni Moda', serif; font-style: italic; font-size: 12pt; color: #a85a3a; margin-top: 2mm; }
+          .couple-names { font-family: 'Bodoni Moda', serif; font-size: 31pt; font-weight: 500; line-height: 1.05; letter-spacing: -0.02em; color: #111; margin: 2mm 0; }
+          .couple-amp { display: inline-block; font-style: italic; font-size: 24pt; color: #a85a3a; margin: 0 2mm; }
+          .date-ribbon { display: flex; justify-content: space-between; align-items: baseline; border-top: 1px solid #1a1a1a; border-bottom: 1px solid #1a1a1a; padding: 3.5mm 0; margin: 2mm 0; }
+          .date-main { font-family: 'Bodoni Moda', serif; font-size: 13pt; font-weight: 700; }
+          .date-sub { font-size: 7.6pt; letter-spacing: 0.16em; text-transform: uppercase; color: #a85a3a; font-weight: 600; }
+          .venue-box { font-size: 8.4pt; color: #47433d; line-height: 1.5; }
+          .venue-box strong { display: block; font-size: 10pt; text-transform: uppercase; letter-spacing: 0.12em; color: #111; margin-bottom: 0.8mm; }
+          .section-kicker { font-size: 7.4pt; letter-spacing: 0.25em; text-transform: uppercase; color: #a85a3a; font-weight: 600; }
+          .section-heading { font-family: 'Bodoni Moda', serif; font-size: 23pt; color: #111; margin: 1mm 0 2mm; line-height: 1.1; }
+          .events-wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm; margin: 3mm 0; }
+          .event-grid-item { border-top: 1.5px solid #1a1a1a; padding: 3.5mm 1mm 2mm; }
+          .event-index { font-family: 'Bodoni Moda', serif; font-size: 16pt; color: #a85a3a; font-style: italic; }
+          .event-name { font-family: 'Bodoni Moda', serif; font-size: 12.5pt; font-weight: 700; color: #111; margin: 1mm 0; }
+          .event-meta { font-size: 7.5pt; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #524e48; }
+          .event-venue { font-size: 8pt; color: #3d3a35; margin-top: 1.2mm; }
+          .event-attire { font-size: 7.4pt; color: #a85a3a; margin-top: 1mm; }
+          .family-block { border-top: 1px solid #1a1a1a; padding: 4mm 0; margin: 2mm 0; }
+          .family-block h4 { font-family: 'Bodoni Moda', serif; font-size: 12.5pt; margin: 0 0 1.2mm; color: #111; }
+          .family-block p { font-size: 8.3pt; color: #47433d; margin: 1mm 0; line-height: 1.55; }
+          .hashtag-pill { display: inline-block; background: #1a1a1a; color: #f7f5f0; padding: 1.8mm 5mm; font-size: 7.8pt; letter-spacing: 0.18em; text-transform: uppercase; }
+        
+  </style>
+</head>
+<body data-default-blessing="THE WEDDING ISSUE • VOL. 01">
+
+  <!-- Screen-Only Floating Toolbar (Auto-Hidden in PDF Export) -->
+  <header class="pdf-toolbar no-print">
+    <div class="pdf-toolbar-title">
+      <span>Modern Editorial Minimal</span>
+      <span class="pdf-toolbar-badge">Minimalist &bull; 3-Page A5 PDF</span>
+    </div>
+    <div class="pdf-toolbar-actions">
+      <a href="../index.html" class="pdf-btn">&larr; All 12 Templates</a>
+      <button type="button" class="pdf-btn pdf-btn-primary" onclick="window.exportToPDF()">Save / Print as PDF</button>
+    </div>
+  </header>
+
+  <main class="pdf-document">
+
+    <!-- ===================== PAGE 1: COVER INVITATION ===================== -->
+    <section class="pdf-page page-cover">
+      <div class="page-layer-frame"><svg viewBox="0 0 560 794" preserveAspectRatio="none" width="100%" height="100%">
+      <line x1="36" y1="36" x2="524" y2="36" stroke="#1a1a1a" stroke-width="1.5"/>
+      <line x1="36" y1="42" x2="524" y2="42" stroke="#1a1a1a" stroke-width="0.5"/>
+      <line x1="36" y1="752" x2="524" y2="752" stroke="#1a1a1a" stroke-width="0.5"/>
+      <line x1="36" y1="758" x2="524" y2="758" stroke="#1a1a1a" stroke-width="1.5"/>
+      <line x1="36" y1="36" x2="36" y2="758" stroke="#1a1a1a" stroke-width="0.5" opacity="0.3"/>
+      <line x1="524" y1="36" x2="524" y2="758" stroke="#1a1a1a" stroke-width="0.5" opacity="0.3"/>
+    </svg></div>
+      <div class="page-content">
+        
+        <div class="editorial-top-bar">
+          <span data-field="blessing">THE WEDDING ISSUE • VOL. 01</span>
+          <span data-field="city">Hyderabad</span>
+        </div>
+        <div>
+          <div class="monogram-stamp" data-field="monogram">A &amp; V</div>
+          <p class="host-line" data-field="hostLine">With the divine blessings of Smt. &amp; Shri Rajeshwar Sharma</p>
+          <p class="invite-line" data-field="inviteLine">Cordially invite you to celebrate the wedding of</p>
+          <h1 class="couple-names">
+            <span data-field="brideName">Ananya</span><br/>
+            <span class="couple-amp">&amp;</span>
+            <span data-field="groomName">Vikramaditya</span>
+          </h1>
+        </div>
+        <div>
+          <div class="date-ribbon">
+            <div class="date-main" data-field="weddingDate">Saturday, 12 December 2026</div>
+            <div class="date-sub" data-field="weddingTime">7:30 PM Onwards</div>
+          </div>
+          <div class="venue-box" style="margin-top: 4mm;">
+            <strong data-field="venueName">Taj Falaknuma Palace</strong>
+            <span data-field="venueAddress">Engine Bowli, Falaknuma, Hyderabad, Telangana</span>
+          </div>
+        </div>
+        
+      </div>
+      <div class="page-number-tag">Page 01 &bull; Invitation</div>
+    </section>
+
+    <!-- ===================== PAGE 2: WEDDING ITINERARY ===================== -->
+    <section class="pdf-page page-inner">
+      <div class="page-layer-frame"><svg viewBox="0 0 560 794" preserveAspectRatio="none" width="100%" height="100%">
+      <line x1="36" y1="36" x2="524" y2="36" stroke="#1a1a1a" stroke-width="1.5"/>
+      <line x1="36" y1="42" x2="524" y2="42" stroke="#1a1a1a" stroke-width="0.5"/>
+      <line x1="36" y1="752" x2="524" y2="752" stroke="#1a1a1a" stroke-width="0.5"/>
+      <line x1="36" y1="758" x2="524" y2="758" stroke="#1a1a1a" stroke-width="1.5"/>
+      <line x1="36" y1="36" x2="36" y2="758" stroke="#1a1a1a" stroke-width="0.5" opacity="0.3"/>
+      <line x1="524" y1="36" x2="524" y2="758" stroke="#1a1a1a" stroke-width="0.5" opacity="0.3"/>
+    </svg></div>
+      <div class="page-content">
+        <div>
+          <div class="section-kicker">Celebration Schedule</div>
+          <h2 class="section-heading">Wedding Festivities</h2>
+          <div style="font-size: 8.5pt; opacity: 0.8;" data-field="coupleFull">Ananya &amp; Vikramaditya</div>
+        </div>
+
+        <div class="events-wrap" data-events-list data-events-layout="grid"></div>
+
+        <div class="venue-box">
+          <strong style="font-size: 9.5pt;">Dress Code</strong>
+          <span data-field="dressCode">Royal Indian Ethnic &amp; Festive Pastels</span>
+        </div>
+      </div>
+      <div class="page-number-tag">Page 02 &bull; Itinerary</div>
+    </section>
+
+    <!-- ===================== PAGE 3: FAMILY, VENUE & RSVP ===================== -->
+    <section class="pdf-page page-rsvp">
+      <div class="page-layer-frame"><svg viewBox="0 0 560 794" preserveAspectRatio="none" width="100%" height="100%">
+      <line x1="36" y1="36" x2="524" y2="36" stroke="#1a1a1a" stroke-width="1.5"/>
+      <line x1="36" y1="42" x2="524" y2="42" stroke="#1a1a1a" stroke-width="0.5"/>
+      <line x1="36" y1="752" x2="524" y2="752" stroke="#1a1a1a" stroke-width="0.5"/>
+      <line x1="36" y1="758" x2="524" y2="758" stroke="#1a1a1a" stroke-width="1.5"/>
+      <line x1="36" y1="36" x2="36" y2="758" stroke="#1a1a1a" stroke-width="0.5" opacity="0.3"/>
+      <line x1="524" y1="36" x2="524" y2="758" stroke="#1a1a1a" stroke-width="0.5" opacity="0.3"/>
+    </svg></div>
+      <div class="page-content">
+        <div>
+          <div class="section-kicker">With Love &amp; Warmth</div>
+          <h2 class="section-heading" data-field="rsvpTitle">RSVP &amp; Best Compliments</h2>
+        </div>
+
+        <div>
+          <div class="family-block">
+            <h4 data-field="brideFull">Ananya Sharma</h4>
+            <p data-field="brideParents">Daughter of Smt. Meera &amp; Shri Rajeshwar Sharma</p>
+          </div>
+          <div class="family-block">
+            <h4 data-field="groomFull">Vikramaditya Kapoor</h4>
+            <p data-field="groomParents">Son of Smt. Sunita &amp; Shri Arvind Kapoor</p>
+          </div>
+          <div class="family-block">
+            <h4>Venue &amp; Contact</h4>
+            <p><strong data-field="venueName">Taj Falaknuma Palace</strong></p>
+            <p data-field="venueAddress">Engine Bowli, Falaknuma, Hyderabad, Telangana</p>
+            <p style="margin-top: 2mm; font-weight: 600;" data-field="rsvpPhone">+91 98480 12345 | +91 98490 67890</p>
+          </div>
+        </div>
+
+        <div>
+          <p style="font-size: 8.3pt; line-height: 1.55; opacity: 0.9; max-width: 96mm; margin: 0 auto 3mm;" data-field="rsvpNote">
+            Kindly grace the occasion with your presence and blessings. No boxed gifts, please.
+          </p>
+          <div class="hashtag-pill" data-field="hashtag">#AnanyaWedsVikram</div>
+        </div>
+      </div>
+      <div class="page-number-tag">Page 03 &bull; RSVP</div>
+    </section>
+
+  </main>
+
+  <script src="../js/wedding-data.js"></script>
+  <script src="../js/template-engine.js"></script>
+</body>
+</html>

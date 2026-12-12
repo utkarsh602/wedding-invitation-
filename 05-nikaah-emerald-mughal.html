@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nikaah Emerald Mughal — Wedding PDF Invitation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/base-pdf.css" />
+  <style>
+
+          .pdf-page { background: #0a2e25; color: #f4f7f2; }
+          .page-content { padding: 33mm 19mm 17mm; text-align: center; justify-content: space-between; }
+          .blessing { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 12pt; color: #e8cb88; letter-spacing: 0.06em; }
+          .host-line { font-size: 8.2pt; letter-spacing: 0.06em; opacity: 0.88; line-height: 1.55; }
+          .invite-line { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 12pt; color: #e8cb88; }
+          .couple-names { font-family: 'Cinzel Decorative', serif; font-size: 21pt; color: #f6e0a5; line-height: 1.25; }
+          .couple-amp { display: block; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 17pt; color: #c9a45c; margin: 1mm 0; }
+          .date-ribbon { border-top: 1px solid rgba(201,164,92,0.5); border-bottom: 1px solid rgba(201,164,92,0.5); padding: 3.2mm 0; margin: 2mm 8mm; }
+          .date-main { font-family: 'Cinzel Decorative', serif; font-size: 11pt; color: #f6e0a5; }
+          .date-sub { font-size: 7.8pt; letter-spacing: 0.14em; text-transform: uppercase; margin-top: 1.2mm; opacity: 0.85; }
+          .venue-box { font-size: 8.5pt; line-height: 1.5; }
+          .venue-box strong { display: block; font-family: 'Cormorant Garamond', serif; font-size: 13pt; color: #f6e0a5; }
+          .section-kicker { font-size: 7.6pt; letter-spacing: 0.24em; text-transform: uppercase; color: #e8cb88; }
+          .section-heading { font-family: 'Cinzel Decorative', serif; font-size: 16.5pt; color: #f6e0a5; margin: 1.5mm 0; }
+          .events-wrap { display: flex; flex-direction: column; gap: 3.4mm; text-align: left; margin: 3mm 0; }
+          .event-card { background: rgba(255,255,255,0.06); border: 1px solid rgba(201,164,92,0.45); border-radius: 6px; padding: 3.2mm 4.2mm; }
+          .event-card-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.8mm; }
+          .event-name { font-family: 'Cormorant Garamond', serif; font-size: 13pt; font-weight: 700; color: #f6e0a5; }
+          .event-date-pill { font-size: 7.2pt; background: rgba(201,164,92,0.22); border: 1px solid rgba(201,164,92,0.55); color: #f6e0a5; padding: 0.8mm 2.4mm; border-radius: 99px; }
+          .event-card-meta { font-size: 8pt; color: #dce7e2; }
+          .event-attire { font-size: 7.4pt; color: #e8cb88; font-style: italic; margin-top: 0.8mm; }
+          .family-block { background: rgba(255,255,255,0.05); border: 1px solid rgba(201,164,92,0.4); border-radius: 8px; padding: 4.2mm; margin: 2mm 0; }
+          .family-block h4 { font-family: 'Cormorant Garamond', serif; font-size: 13pt; color: #f6e0a5; margin: 0 0 1mm; }
+          .family-block p { font-size: 8.2pt; margin: 1mm 0; line-height: 1.5; opacity: 0.9; }
+          .hashtag-pill { display: inline-block; border: 1px solid #c9a45c; padding: 1.6mm 5mm; border-radius: 999px; font-size: 8pt; letter-spacing: 0.12em; color: #f6e0a5; }
+        
+  </style>
+</head>
+<body data-default-blessing="Bismillah-ir-Rahman-ir-Rahim">
+
+  <!-- Screen-Only Floating Toolbar (Auto-Hidden in PDF Export) -->
+  <header class="pdf-toolbar no-print">
+    <div class="pdf-toolbar-title">
+      <span>Nikaah Emerald Mughal</span>
+      <span class="pdf-toolbar-badge">Nikaah & Walima &bull; 3-Page A5 PDF</span>
+    </div>
+    <div class="pdf-toolbar-actions">
+      <a href="../index.html" class="pdf-btn">&larr; All 12 Templates</a>
+      <button type="button" class="pdf-btn pdf-btn-primary" onclick="window.exportToPDF()">Save / Print as PDF</button>
+    </div>
+  </header>
+
+  <main class="pdf-document">
+
+    <!-- ===================== PAGE 1: COVER INVITATION ===================== -->
+    <section class="pdf-page page-cover">
+      <div class="page-layer-frame"><svg viewBox="0 0 560 794" preserveAspectRatio="none" width="100%" height="100%">
+      <defs>
+        <pattern id="islamicStar" width="44" height="44" patternUnits="userSpaceOnUse">
+          <polygon points="22,4 27,17 40,22 27,27 22,40 17,27 4,22 17,17" fill="none" stroke="#c9a45c" stroke-width="0.5" opacity="0.18"/>
+        </pattern>
+      </defs>
+      <rect x="0" y="0" width="560" height="794" fill="url(#islamicStar)"/>
+      <rect x="18" y="18" width="524" height="758" fill="none" stroke="#c9a45c" stroke-width="2"/>
+      <!-- Mughal Pointed Arch -->
+      <path d="M 46 752 L 46 185 Q 46 105 280 42 Q 514 105 514 185 L 514 752 Z"
+            fill="#0a2e25" fill-opacity="0.88" stroke="#c9a45c" stroke-width="2"/>
+      <path d="M 58 740 L 58 190 Q 58 120 280 58 Q 502 120 502 190 L 502 740 Z"
+            fill="none" stroke="#c9a45c" stroke-width="0.8" stroke-dasharray="5 3"/>
+      <!-- Top Rub el Hizb 8-point Star -->
+      <g transform="translate(280, 96)">
+        <rect x="-12" y="-12" width="24" height="24" fill="none" stroke="#e4c57e" stroke-width="1.2"/>
+        <rect x="-12" y="-12" width="24" height="24" transform="rotate(45)" fill="none" stroke="#e4c57e" stroke-width="1.2"/>
+        <circle cx="0" cy="0" r="3" fill="#e4c57e"/>
+      </g>
+    </svg></div>
+      <div class="page-content">
+        
+        <div>
+          <div class="blessing" data-field="blessing">Bismillah-ir-Rahman-ir-Rahim</div>
+          
+        </div>
+        <div>
+          <p class="host-line" data-field="hostLine">With the divine blessings of Smt. &amp; Shri Rajeshwar Sharma</p>
+          <p class="invite-line" data-field="inviteLine">Cordially invite you to celebrate the auspicious wedding of</p>
+          <h1 class="couple-names">
+            <span data-field="brideName">Ananya</span>
+            <span class="couple-amp">&amp;</span>
+            <span data-field="groomName">Vikramaditya</span>
+          </h1>
+        </div>
+        <div>
+          <div class="date-ribbon">
+            <div class="date-main" data-field="weddingDate">Saturday, 12 December 2026</div>
+            <div class="date-sub" data-field="weddingTime">7:30 PM Onwards</div>
+          </div>
+          <div class="venue-box">
+            <strong data-field="venueName">Taj Falaknuma Palace</strong>
+            <span data-field="venueAddress">Engine Bowli, Falaknuma, Hyderabad, Telangana</span>
+          </div>
+        </div>
+        
+      </div>
+      <div class="page-number-tag">Page 01 &bull; Invitation</div>
+    </section>
+
+    <!-- ===================== PAGE 2: WEDDING ITINERARY ===================== -->
+    <section class="pdf-page page-inner">
+      <div class="page-layer-frame"><svg viewBox="0 0 560 794" preserveAspectRatio="none" width="100%" height="100%">
+      <defs>
+        <pattern id="islamicStar" width="44" height="44" patternUnits="userSpaceOnUse">
+          <polygon points="22,4 27,17 40,22 27,27 22,40 17,27 4,22 17,17" fill="none" stroke="#c9a45c" stroke-width="0.5" opacity="0.18"/>
+        </pattern>
+      </defs>
+      <rect x="0" y="0" width="560" height="794" fill="url(#islamicStar)"/>
+      <rect x="18" y="18" width="524" height="758" fill="none" stroke="#c9a45c" stroke-width="2"/>
+      <!-- Mughal Pointed Arch -->
+      <path d="M 46 752 L 46 185 Q 46 105 280 42 Q 514 105 514 185 L 514 752 Z"
+            fill="#0a2e25" fill-opacity="0.88" stroke="#c9a45c" stroke-width="2"/>
+      <path d="M 58 740 L 58 190 Q 58 120 280 58 Q 502 120 502 190 L 502 740 Z"
+            fill="none" stroke="#c9a45c" stroke-width="0.8" stroke-dasharray="5 3"/>
+      <!-- Top Rub el Hizb 8-point Star -->
+      <g transform="translate(280, 96)">
+        <rect x="-12" y="-12" width="24" height="24" fill="none" stroke="#e4c57e" stroke-width="1.2"/>
+        <rect x="-12" y="-12" width="24" height="24" transform="rotate(45)" fill="none" stroke="#e4c57e" stroke-width="1.2"/>
+        <circle cx="0" cy="0" r="3" fill="#e4c57e"/>
+      </g>
+    </svg></div>
+      <div class="page-content">
+        <div>
+          <div class="section-kicker">Celebration Schedule</div>
+          <h2 class="section-heading">Wedding Festivities</h2>
+          <div style="font-size: 8.5pt; opacity: 0.8;" data-field="coupleFull">Ananya &amp; Vikramaditya</div>
+        </div>
+
+        <div class="events-wrap" data-events-list data-events-layout="cards"></div>
+
+        <div class="venue-box">
+          <strong style="font-size: 9.5pt;">Dress Code</strong>
+          <span data-field="dressCode">Royal Indian Ethnic &amp; Festive Pastels</span>
+        </div>
+      </div>
+      <div class="page-number-tag">Page 02 &bull; Itinerary</div>
+    </section>
+
+    <!-- ===================== PAGE 3: FAMILY, VENUE & RSVP ===================== -->
+    <section class="pdf-page page-rsvp">
+      <div class="page-layer-frame"><svg viewBox="0 0 560 794" preserveAspectRatio="none" width="100%" height="100%">
+      <defs>
+        <pattern id="islamicStar" width="44" height="44" patternUnits="userSpaceOnUse">
+          <polygon points="22,4 27,17 40,22 27,27 22,40 17,27 4,22 17,17" fill="none" stroke="#c9a45c" stroke-width="0.5" opacity="0.18"/>
+        </pattern>
+      </defs>
+      <rect x="0" y="0" width="560" height="794" fill="url(#islamicStar)"/>
+      <rect x="18" y="18" width="524" height="758" fill="none" stroke="#c9a45c" stroke-width="2"/>
+      <!-- Mughal Pointed Arch -->
+      <path d="M 46 752 L 46 185 Q 46 105 280 42 Q 514 105 514 185 L 514 752 Z"
+            fill="#0a2e25" fill-opacity="0.88" stroke="#c9a45c" stroke-width="2"/>
+      <path d="M 58 740 L 58 190 Q 58 120 280 58 Q 502 120 502 190 L 502 740 Z"
+            fill="none" stroke="#c9a45c" stroke-width="0.8" stroke-dasharray="5 3"/>
+      <!-- Top Rub el Hizb 8-point Star -->
+      <g transform="translate(280, 96)">
+        <rect x="-12" y="-12" width="24" height="24" fill="none" stroke="#e4c57e" stroke-width="1.2"/>
+        <rect x="-12" y="-12" width="24" height="24" transform="rotate(45)" fill="none" stroke="#e4c57e" stroke-width="1.2"/>
+        <circle cx="0" cy="0" r="3" fill="#e4c57e"/>
+      </g>
+    </svg></div>
+      <div class="page-content">
+        <div>
+          <div class="section-kicker">With Love &amp; Warmth</div>
+          <h2 class="section-heading" data-field="rsvpTitle">RSVP &amp; Best Compliments</h2>
+        </div>
+
+        <div>
+          <div class="family-block">
+            <h4 data-field="brideFull">Ananya Sharma</h4>
+            <p data-field="brideParents">Daughter of Smt. Meera &amp; Shri Rajeshwar Sharma</p>
+          </div>
+          <div class="family-block">
+            <h4 data-field="groomFull">Vikramaditya Kapoor</h4>
+            <p data-field="groomParents">Son of Smt. Sunita &amp; Shri Arvind Kapoor</p>
+          </div>
+          <div class="family-block">
+            <h4>Venue &amp; Contact</h4>
+            <p><strong data-field="venueName">Taj Falaknuma Palace</strong></p>
+            <p data-field="venueAddress">Engine Bowli, Falaknuma, Hyderabad, Telangana</p>
+            <p style="margin-top: 2mm; font-weight: 600;" data-field="rsvpPhone">+91 98480 12345 | +91 98490 67890</p>
+          </div>
+        </div>
+
+        <div>
+          <p style="font-size: 8.3pt; line-height: 1.55; opacity: 0.9; max-width: 96mm; margin: 0 auto 3mm;" data-field="rsvpNote">
+            Kindly grace the occasion with your presence and blessings. No boxed gifts, please.
+          </p>
+          <div class="hashtag-pill" data-field="hashtag">#AnanyaWedsVikram</div>
+        </div>
+      </div>
+      <div class="page-number-tag">Page 03 &bull; RSVP</div>
+    </section>
+
+  </main>
+
+  <script src="../js/wedding-data.js"></script>
+  <script src="../js/template-engine.js"></script>
+</body>
+</html>

@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tirumala Temple Gold — Wedding PDF Invitation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&family=Yeseva+One&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/base-pdf.css" />
+  <style>
+
+          .pdf-page.page-cover { background: linear-gradient(160deg, #0d3b2e 0%, #07241c 100%); color: #fff8e6; }
+          .pdf-page.page-inner { background: #fff9ec; color: #123328; }
+          .pdf-page.page-rsvp  { background: linear-gradient(180deg, #104234 0%, #07221a 100%); color: #fff8e6; }
+          .page-content { padding: 20mm 16mm 18mm; text-align: center; justify-content: space-between; }
+          .blessing { font-family: 'Lora', serif; font-size: 10pt; letter-spacing: 0.12em; color: #f4d374; font-weight: 600; }
+          .crest { color: #f4d374; margin: 2mm auto; }
+          .host-line { font-size: 8.5pt; line-height: 1.55; opacity: 0.9; max-width: 96mm; margin: 0 auto; }
+          .invite-line { font-family: 'Lora', serif; font-style: italic; font-size: 11pt; color: #f4d374; }
+          .couple-names { font-family: 'Yeseva One', serif; font-size: 24pt; line-height: 1.2; color: #fae094; margin: 2mm 0; }
+          .couple-amp { display: block; font-family: 'Lora', serif; font-style: italic; font-size: 15pt; color: #e2b444; margin: 1.5mm 0; }
+          .date-ribbon { background: rgba(212,160,23,0.14); border: 1px solid rgba(244,211,116,0.55); border-radius: 8px; padding: 3.5mm 5mm; margin: 3mm 6mm; }
+          .date-main { font-family: 'Yeseva One', serif; font-size: 12pt; color: #fae094; letter-spacing: 0.05em; }
+          .date-sub { font-size: 8.2pt; text-transform: uppercase; letter-spacing: 0.15em; margin-top: 1.2mm; opacity: 0.9; }
+          .venue-box { font-size: 8.8pt; line-height: 1.5; }
+          .venue-box strong { display: block; font-family: 'Lora', serif; font-size: 12pt; color: #fae094; }
+          .section-kicker { font-size: 8pt; letter-spacing: 0.22em; text-transform: uppercase; color: #a97a12; font-weight: 600; }
+          .section-heading { font-family: 'Yeseva One', serif; font-size: 19pt; color: #0d3b2e; margin: 1.5mm 0; }
+          .page-rsvp .section-kicker { color: #f4d374; }
+          .page-rsvp .section-heading { color: #fae094; }
+          .events-wrap { display: flex; flex-direction: column; gap: 4.5mm; margin: 4mm 0; text-align: left; }
+          .event-row { display: grid; grid-template-columns: 31mm 8mm 1fr; align-items: start; gap: 2mm; }
+          .event-time-col { text-align: right; padding-top: 1mm; }
+          .event-date { font-size: 8pt; font-weight: 700; color: #0d3b2e; text-transform: uppercase; }
+          .event-time { font-size: 8pt; color: #9c7215; font-weight: 600; margin-top: 0.6mm; }
+          .event-dot-col { display: flex; justify-content: center; padding-top: 2mm; position: relative; }
+          .event-dot { width: 9px; height: 9px; border-radius: 50%; background: #d4a017; border: 2px solid #0d3b2e; }
+          .event-info-col { background: rgba(13,59,46,0.05); border: 1px solid rgba(212,160,23,0.4); border-radius: 6px; padding: 3mm 4mm; }
+          .event-name { font-family: 'Yeseva One', serif; font-size: 11.5pt; color: #0d3b2e; }
+          .event-venue { font-size: 8.3pt; color: #2b4c41; margin-top: 1mm; }
+          .event-attire { font-size: 7.6pt; color: #9c7215; margin-top: 1mm; font-style: italic; }
+          .family-block { background: rgba(255,255,255,0.06); border: 1px solid rgba(244,211,116,0.4); border-radius: 8px; padding: 4.5mm; margin: 2.5mm 0; }
+          .family-block h4 { font-family: 'Yeseva One', serif; font-size: 11.5pt; color: #fae094; margin: 0 0 1.5mm; }
+          .family-block p { font-size: 8.4pt; margin: 1mm 0; line-height: 1.5; }
+          .hashtag-pill { display: inline-block; background: rgba(212,160,23,0.2); border: 1px solid #f4d374; padding: 1.8mm 5mm; border-radius: 999px; font-size: 8.5pt; color: #fae094; }
+        
+  </style>
+</head>
+<body data-default-blessing="|| Sri Ganeshaya Namah  •  Shubhamastu ||">
+
+  <!-- Screen-Only Floating Toolbar (Auto-Hidden in PDF Export) -->
+  <header class="pdf-toolbar no-print">
+    <div class="pdf-toolbar-title">
+      <span>Tirumala Temple Gold</span>
+      <span class="pdf-toolbar-badge">South Indian &bull; 3-Page A5 PDF</span>
+    </div>
+    <div class="pdf-toolbar-actions">
+      <a href="../index.html" class="pdf-btn">&larr; All 12 Templates</a>
+      <button type="button" class="pdf-btn pdf-btn-primary" onclick="window.exportToPDF()">Save / Print as PDF</button>
+    </div>
+  </header>
+
+  <main class="pdf-document">
+
+    <!-- ===================== PAGE 1: COVER INVITATION ===================== -->
+    <section class="pdf-page page-cover">
+      <div class="page-layer-frame"><svg viewBox="0 0 560 794" preserveAspectRatio="none" width="100%" height="100%">
+      <defs>
+        <linearGradient id="templeGold" x1="0%" y1="0%" x2="100%" y2="0%">
+          <stop offset="0%" stop-color="#b88414"/>
+          <stop offset="50%" stop-color="#f6d878"/>
+          <stop offset="100%" stop-color="#b88414"/>
+        </linearGradient>
+      </defs>
+      <!-- Outer Kanjeevaram Zari Border -->
+      <rect x="14" y="14" width="532" height="766" fill="none" stroke="url(#templeGold)" stroke-width="5"/>
+      <rect x="24" y="24" width="512" height="746" fill="none" stroke="url(#templeGold)" stroke-width="1.2"/>
+      <!-- Mango Toran Garland Top -->
+      <path d="M24 28 Q 75 68 126 28 Q 177 68 228 28 Q 280 68 332 28 Q 383 68 434 28 Q 485 68 536 28"
+            fill="none" stroke="url(#templeGold)" stroke-width="2"/>
+      <g fill="url(#templeGold)" opacity="0.9">
+        <ellipse cx="75" cy="54" rx="5" ry="12"/>
+        <ellipse cx="177" cy="54" rx="5" ry="12"/>
+        <ellipse cx="280" cy="56" rx="6" ry="14"/>
+        <ellipse cx="383" cy="54" rx="5" ry="12"/>
+        <ellipse cx="485" cy="54" rx="5" ry="12"/>
+      </g>
+      <!-- Temple Pillars Left & Right -->
+      <line x1="42" y1="88" x2="42" y2="740" stroke="url(#templeGold)" stroke-width="1.4" opacity="0.65"/>
+      <line x1="518" y1="88" x2="518" y2="740" stroke="url(#templeGold)" stroke-width="1.4" opacity="0.65"/>
+      <!-- Bottom Gopuram Silhouette Band -->
+      <path d="M 24 770 L 24 748 L 195 748 L 210 734 L 228 734 L 242 718 L 260 718 L 272 702 L 288 702 L 300 718 L 318 718 L 332 734 L 350 734 L 365 748 L 536 748 L 536 770 Z"
+            fill="url(#templeGold)" opacity="0.22"/>
+    </svg></div>
+      <div class="page-content">
+        
+        <div>
+          <div class="blessing" data-field="blessing">|| Sri Ganeshaya Namah  •  Shubhamastu ||</div>
+          <div class="crest"><svg width="64" height="64" viewBox="0 0 80 80" class="divider-svg">
+      <g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+        <path d="M26 50 C20 62, 26 70, 40 70 C54 70, 60 62, 54 50 C50 42, 48 38, 48 34 L32 34 C32 38, 30 42, 26 50 Z" fill="currentColor" fill-opacity="0.16"/>
+        <ellipse cx="40" cy="34" rx="11" ry="3.5"/>
+        <circle cx="40" cy="24" r="9" fill="currentColor" fill-opacity="0.22"/>
+        <path d="M31 28 C18 22, 16 14, 24 14 C28 14, 32 19, 34 25"/>
+        <path d="M49 28 C62 22, 64 14, 56 14 C52 14, 48 19, 46 25"/>
+        <path d="M40 15 C38 8, 42 8, 40 15"/>
+        <path d="M30 52 Q40 58 50 52"/>
+      </g>
+    </svg></div>
+        </div>
+        <div>
+          <p class="host-line" data-field="hostLine">With the divine blessings of Smt. &amp; Shri Rajeshwar Sharma</p>
+          <p class="invite-line" data-field="inviteLine">Cordially invite you to celebrate the auspicious wedding of</p>
+          <h1 class="couple-names">
+            <span data-field="brideName">Ananya</span>
+            <span class="couple-amp">&amp;</span>
+            <span data-field="groomName">Vikramaditya</span>
+          </h1>
+        </div>
+        <div>
+          <div class="date-ribbon">
+            <div class="date-main" data-field="weddingDate">Saturday, 12 December 2026</div>
+            <div class="date-sub" data-field="weddingTime">7:30 PM Onwards</div>
+          </div>
+          <div class="venue-box">
+            <strong data-field="venueName">Taj Falaknuma Palace</strong>
+            <span data-field="venueAddress">Engine Bowli, Falaknuma, Hyderabad, Telangana</span>
+          </div>
+        </div>
+        
+      </div>
+      <div class="page-number-tag">Page 01 &bull; Invitation</div>
+    </section>
+
+    <!-- ===================== PAGE 2: WEDDING ITINERARY ===================== -->
+    <section class="pdf-page page-inner">
+      <div class="page-layer-frame"><svg viewBox="0 0 560 794" preserveAspectRatio="none" width="100%" height="100%">
+      <defs>
+        <linearGradient id="templeGold" x1="0%" y1="0%" x2="100%" y2="0%">
+          <stop offset="0%" stop-color="#b88414"/>
+          <stop offset="50%" stop-color="#f6d878"/>
+          <stop offset="100%" stop-color="#b88414"/>
+        </linearGradient>
+      </defs>
+      <!-- Outer Kanjeevaram Zari Border -->
+      <rect x="14" y="14" width="532" height="766" fill="none" stroke="url(#templeGold)" stroke-width="5"/>
+      <rect x="24" y="24" width="512" height="746" fill="none" stroke="url(#templeGold)" stroke-width="1.2"/>
+      <!-- Mango Toran Garland Top -->
+      <path d="M24 28 Q 75 68 126 28 Q 177 68 228 28 Q 280 68 332 28 Q 383 68 434 28 Q 485 68 536 28"
+            fill="none" stroke="url(#templeGold)" stroke-width="2"/>
+      <g fill="url(#templeGold)" opacity="0.9">
+        <ellipse cx="75" cy="54" rx="5" ry="12"/>
+        <ellipse cx="177" cy="54" rx="5" ry="12"/>
+        <ellipse cx="280" cy="56" rx="6" ry="14"/>
+        <ellipse cx="383" cy="54" rx="5" ry="12"/>
+        <ellipse cx="485" cy="54" rx="5" ry="12"/>
+      </g>
+      <!-- Temple Pillars Left & Right -->
+      <line x1="42" y1="88" x2="42" y2="740" stroke="url(#templeGold)" stroke-width="1.4" opacity="0.65"/>
+      <line x1="518" y1="88" x2="518" y2="740" stroke="url(#templeGold)" stroke-width="1.4" opacity="0.65"/>
+      <!-- Bottom Gopuram Silhouette Band -->
+      <path d="M 24 770 L 24 748 L 195 748 L 210 734 L 228 734 L 242 718 L 260 718 L 272 702 L 288 702 L 300 718 L 318 718 L 332 734 L 350 734 L 365 748 L 536 748 L 536 770 Z"
+            fill="url(#templeGold)" opacity="0.22"/>
+    </svg></div>
+      <div class="page-content">
+        <div>
+          <div class="section-kicker">Celebration Schedule</div>
+          <h2 class="section-heading">Wedding Festivities</h2>
+          <div style="font-size: 8.5pt; opacity: 0.8;" data-field="coupleFull">Ananya &amp; Vikramaditya</div>
+        </div>
+
+        <div class="events-wrap" data-events-list data-events-layout="timeline"></div>
+
+        <div class="venue-box">
+          <strong style="font-size: 9.5pt;">Dress Code</strong>
+          <span data-field="dressCode">Royal Indian Ethnic &amp; Festive Pastels</span>
+        </div>
+      </div>
+      <div class="page-number-tag">Page 02 &bull; Itinerary</div>
+    </section>
+
+    <!-- ===================== PAGE 3: FAMILY, VENUE & RSVP ===================== -->
+    <section class="pdf-page page-rsvp">
+      <div class="page-layer-frame"><svg viewBox="0 0 560 794" preserveAspectRatio="none" width="100%" height="100%">
+      <defs>
+        <linearGradient id="templeGold" x1="0%" y1="0%" x2="100%" y2="0%">
+          <stop offset="0%" stop-color="#b88414"/>
+          <stop offset="50%" stop-color="#f6d878"/>
+          <stop offset="100%" stop-color="#b88414"/>
+        </linearGradient>
+      </defs>
+      <!-- Outer Kanjeevaram Zari Border -->
+      <rect x="14" y="14" width="532" height="766" fill="none" stroke="url(#templeGold)" stroke-width="5"/>
+      <rect x="24" y="24" width="512" height="746" fill="none" stroke="url(#templeGold)" stroke-width="1.2"/>
+      <!-- Mango Toran Garland Top -->
+      <path d="M24 28 Q 75 68 126 28 Q 177 68 228 28 Q 280 68 332 28 Q 383 68 434 28 Q 485 68 536 28"
+            fill="none" stroke="url(#templeGold)" stroke-width="2"/>
+      <g fill="url(#templeGold)" opacity="0.9">
+        <ellipse cx="75" cy="54" rx="5" ry="12"/>
+        <ellipse cx="177" cy="54" rx="5" ry="12"/>
+        <ellipse cx="280" cy="56" rx="6" ry="14"/>
+        <ellipse cx="383" cy="54" rx="5" ry="12"/>
+        <ellipse cx="485" cy="54" rx="5" ry="12"/>
+      </g>
+      <!-- Temple Pillars Left & Right -->
+      <line x1="42" y1="88" x2="42" y2="740" stroke="url(#templeGold)" stroke-width="1.4" opacity="0.65"/>
+      <line x1="518" y1="88" x2="518" y2="740" stroke="url(#templeGold)" stroke-width="1.4" opacity="0.65"/>
+      <!-- Bottom Gopuram Silhouette Band -->
+      <path d="M 24 770 L 24 748 L 195 748 L 210 734 L 228 734 L 242 718 L 260 718 L 272 702 L 288 702 L 300 718 L 318 718 L 332 734 L 350 734 L 365 748 L 536 748 L 536 770 Z"
+            fill="url(#templeGold)" opacity="0.22"/>
+    </svg></div>
+      <div class="page-content">
+        <div>
+          <div class="section-kicker">With Love &amp; Warmth</div>
+          <h2 class="section-heading" data-field="rsvpTitle">RSVP &amp; Best Compliments</h2>
+        </div>
+
+        <div>
+          <div class="family-block">
+            <h4 data-field="brideFull">Ananya Sharma</h4>
+            <p data-field="brideParents">Daughter of Smt. Meera &amp; Shri Rajeshwar Sharma</p>
+          </div>
+          <div class="family-block">
+            <h4 data-field="groomFull">Vikramaditya Kapoor</h4>
+            <p data-field="groomParents">Son of Smt. Sunita &amp; Shri Arvind Kapoor</p>
+          </div>
+          <div class="family-block">
+            <h4>Venue &amp; Contact</h4>
+            <p><strong data-field="venueName">Taj Falaknuma Palace</strong></p>
+            <p data-field="venueAddress">Engine Bowli, Falaknuma, Hyderabad, Telangana</p>
+            <p style="margin-top: 2mm; font-weight: 600;" data-field="rsvpPhone">+91 98480 12345 | +91 98490 67890</p>
+          </div>
+        </div>
+
+        <div>
+          <p style="font-size: 8.3pt; line-height: 1.55; opacity: 0.9; max-width: 96mm; margin: 0 auto 3mm;" data-field="rsvpNote">
+            Kindly grace the occasion with your presence and blessings. No boxed gifts, please.
+          </p>
+          <div class="hashtag-pill" data-field="hashtag">#AnanyaWedsVikram</div>
+        </div>
+      </div>
+      <div class="page-number-tag">Page 03 &bull; RSVP</div>
+    </section>
+
+  </main>
+
+  <script src="../js/wedding-data.js"></script>
+  <script src="../js/template-engine.js"></script>
+</body>
+</html>

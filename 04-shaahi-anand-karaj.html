@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shaahi Anand Karaj — Wedding PDF Invitation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/base-pdf.css" />
+  <style>
+
+          .pdf-page.page-cover { background: radial-gradient(circle at 50% 30%, #1d3258 0%, #0d172a 100%); color: #f7efe1; }
+          .pdf-page.page-inner { background: #f8f3e9; color: #12203a; }
+          .pdf-page.page-rsvp  { background: linear-gradient(180deg, #13223e 0%, #0a1324 100%); color: #f7efe1; }
+          .page-content { padding: 24mm 17mm 16mm; text-align: center; justify-content: space-between; }
+          .blessing { font-family: 'Cinzel', serif; font-size: 11pt; letter-spacing: 0.16em; color: #f3d587; font-weight: 600; }
+          .crest { color: #e2b85f; margin: 2mm auto; }
+          .host-line { font-size: 8.3pt; letter-spacing: 0.08em; text-transform: uppercase; opacity: 0.88; line-height: 1.5; }
+          .invite-line { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 12.5pt; color: #f3d587; }
+          .couple-names { font-family: 'Cinzel', serif; font-size: 22pt; font-weight: 700; letter-spacing: 0.07em; color: #fae4a6; line-height: 1.25; }
+          .couple-amp { display: block; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 17pt; color: #d9a84e; margin: 1mm 0; }
+          .date-ribbon { border-top: 1px solid rgba(217,168,78,0.55); border-bottom: 1px solid rgba(217,168,78,0.55); padding: 3.2mm 0; margin: 3mm 10mm; }
+          .date-main { font-family: 'Cinzel', serif; font-size: 11.5pt; letter-spacing: 0.1em; color: #fae4a6; }
+          .date-sub { font-size: 8pt; letter-spacing: 0.16em; text-transform: uppercase; margin-top: 1.2mm; opacity: 0.85; }
+          .venue-box { font-size: 8.8pt; line-height: 1.5; }
+          .venue-box strong { display: block; font-family: 'Cinzel', serif; font-size: 11pt; color: #f3d587; }
+          .section-kicker { font-size: 7.8pt; letter-spacing: 0.24em; text-transform: uppercase; color: #a07323; font-weight: 600; }
+          .section-heading { font-family: 'Cinzel', serif; font-size: 18pt; color: #12203a; margin: 1.5mm 0; }
+          .page-rsvp .section-kicker { color: #f3d587; }
+          .page-rsvp .section-heading { color: #fae4a6; }
+          .events-wrap { display: flex; flex-direction: column; gap: 3.6mm; text-align: left; margin: 3mm 0; }
+          .event-card { background: #ffffff; border: 1px solid #e2cfa9; border-left: 4px solid #12203a; border-radius: 6px; padding: 3.5mm 4.5mm; }
+          .event-card-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1mm; }
+          .event-name { font-family: 'Cinzel', serif; font-size: 11pt; font-weight: 700; color: #12203a; }
+          .event-date-pill { font-size: 7.4pt; font-weight: 600; background: #12203a; color: #f3d587; padding: 1mm 2.5mm; border-radius: 4px; }
+          .event-card-meta { font-size: 8.3pt; color: #36455f; }
+          .event-attire { font-size: 7.6pt; color: #9c7124; font-style: italic; margin-top: 1mm; }
+          .family-block { background: rgba(255,255,255,0.06); border: 1px solid rgba(217,168,78,0.4); border-radius: 8px; padding: 4.5mm; margin: 2.5mm 0; }
+          .family-block h4 { font-family: 'Cinzel', serif; font-size: 11pt; color: #fae4a6; margin: 0 0 1.5mm; }
+          .family-block p { font-size: 8.4pt; margin: 1mm 0; line-height: 1.5; opacity: 0.9; }
+          .hashtag-pill { display: inline-block; border: 1px solid #d9a84e; padding: 1.8mm 5mm; border-radius: 999px; font-size: 8.2pt; letter-spacing: 0.14em; color: #fae4a6; }
+        
+  </style>
+</head>
+<body data-default-blessing="|| Ik Onkar Satnam ||">
+
+  <!-- Screen-Only Floating Toolbar (Auto-Hidden in PDF Export) -->
+  <header class="pdf-toolbar no-print">
+    <div class="pdf-toolbar-title">
+      <span>Shaahi Anand Karaj</span>
+      <span class="pdf-toolbar-badge">Punjabi & Sikh &bull; 3-Page A5 PDF</span>
+    </div>
+    <div class="pdf-toolbar-actions">
+      <a href="../index.html" class="pdf-btn">&larr; All 12 Templates</a>
+      <button type="button" class="pdf-btn pdf-btn-primary" onclick="window.exportToPDF()">Save / Print as PDF</button>
+    </div>
+  </header>
+
+  <main class="pdf-document">
+
+    <!-- ===================== PAGE 1: COVER INVITATION ===================== -->
+    <section class="pdf-page page-cover">
+      <div class="page-layer-frame"><svg viewBox="0 0 560 794" preserveAspectRatio="none" width="100%" height="100%">
+      <defs>
+        <linearGradient id="sikhGold" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#f6de97"/>
+          <stop offset="50%" stop-color="#d4a243"/>
+          <stop offset="100%" stop-color="#9e6f1e"/>
+        </linearGradient>
+      </defs>
+      <rect x="18" y="18" width="524" height="758" fill="none" stroke="url(#sikhGold)" stroke-width="2"/>
+      <rect x="28" y="28" width="504" height="738" fill="none" stroke="url(#sikhGold)" stroke-width="0.8"/>
+      <!-- Sikh Gurudwara Fluted Dome Arch -->
+      <path d="M 48 746 L 48 165 C 48 115, 175 110, 280 44 C 385 110, 512 115, 512 165 L 512 746 Z"
+            fill="none" stroke="url(#sikhGold)" stroke-width="1.8"/>
+      <path d="M 58 736 L 58 172 C 58 128, 178 122, 280 60 C 382 122, 502 128, 502 172 L 502 736 Z"
+            fill="none" stroke="url(#sikhGold)" stroke-width="0.7" opacity="0.7"/>
+      <!-- Spire -->
+      <line x1="280" y1="22" x2="280" y2="44" stroke="url(#sikhGold)" stroke-width="2"/>
+      <circle cx="280" cy="24" r="3.5" fill="url(#sikhGold)"/>
+    </svg></div>
+      <div class="page-content">
+        
+        <div>
+          <div class="blessing" data-field="blessing">|| Ik Onkar Satnam ||</div>
+          <div class="crest"><svg width="78" height="44" viewBox="0 0 120 68" class="divider-svg">
+      <g fill="none" stroke="currentColor" stroke-width="1.6">
+        <path d="M60 10 C52 24, 48 38, 60 52 C72 38, 68 24, 60 10 Z" fill="currentColor" fill-opacity="0.18"/>
+        <path d="M60 52 C42 48, 30 34, 34 20 C44 26, 52 36, 60 52 Z" fill="currentColor" fill-opacity="0.12"/>
+        <path d="M60 52 C78 48, 90 34, 86 20 C76 26, 68 36, 60 52 Z" fill="currentColor" fill-opacity="0.12"/>
+        <path d="M60 52 C34 54, 18 46, 14 34 C28 36, 44 42, 60 52 Z"/>
+        <path d="M60 52 C86 54, 102 46, 106 34 C92 36, 76 42, 60 52 Z"/>
+        <line x1="8" y1="58" x2="112" y2="58" stroke-width="1" opacity="0.6"/>
+        <circle cx="60" cy="58" r="2.8" fill="currentColor"/>
+      </g>
+    </svg></div>
+        </div>
+        <div>
+          <p class="host-line" data-field="hostLine">With the divine blessings of Smt. &amp; Shri Rajeshwar Sharma</p>
+          <p class="invite-line" data-field="inviteLine">Cordially invite you to celebrate the auspicious wedding of</p>
+          <h1 class="couple-names">
+            <span data-field="brideName">Ananya</span>
+            <span class="couple-amp">&amp;</span>
+            <span data-field="groomName">Vikramaditya</span>
+          </h1>
+        </div>
+        <div>
+          <div class="date-ribbon">
+            <div class="date-main" data-field="weddingDate">Saturday, 12 December 2026</div>
+            <div class="date-sub" data-field="weddingTime">7:30 PM Onwards</div>
+          </div>
+          <div class="venue-box">
+            <strong data-field="venueName">Taj Falaknuma Palace</strong>
+            <span data-field="venueAddress">Engine Bowli, Falaknuma, Hyderabad, Telangana</span>
+          </div>
+        </div>
+        
+      </div>
+      <div class="page-number-tag">Page 01 &bull; Invitation</div>
+    </section>
+
+    <!-- ===================== PAGE 2: WEDDING ITINERARY ===================== -->
+    <section class="pdf-page page-inner">
+      <div class="page-layer-frame"><svg viewBox="0 0 560 794" preserveAspectRatio="none" width="100%" height="100%">
+      <defs>
+        <linearGradient id="sikhGold" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#f6de97"/>
+          <stop offset="50%" stop-color="#d4a243"/>
+          <stop offset="100%" stop-color="#9e6f1e"/>
+        </linearGradient>
+      </defs>
+      <rect x="18" y="18" width="524" height="758" fill="none" stroke="url(#sikhGold)" stroke-width="2"/>
+      <rect x="28" y="28" width="504" height="738" fill="none" stroke="url(#sikhGold)" stroke-width="0.8"/>
+      <!-- Sikh Gurudwara Fluted Dome Arch -->
+      <path d="M 48 746 L 48 165 C 48 115, 175 110, 280 44 C 385 110, 512 115, 512 165 L 512 746 Z"
+            fill="none" stroke="url(#sikhGold)" stroke-width="1.8"/>
+      <path d="M 58 736 L 58 172 C 58 128, 178 122, 280 60 C 382 122, 502 128, 502 172 L 502 736 Z"
+            fill="none" stroke="url(#sikhGold)" stroke-width="0.7" opacity="0.7"/>
+      <!-- Spire -->
+      <line x1="280" y1="22" x2="280" y2="44" stroke="url(#sikhGold)" stroke-width="2"/>
+      <circle cx="280" cy="24" r="3.5" fill="url(#sikhGold)"/>
+    </svg></div>
+      <div class="page-content">
+        <div>
+          <div class="section-kicker">Celebration Schedule</div>
+          <h2 class="section-heading">Wedding Festivities</h2>
+          <div style="font-size: 8.5pt; opacity: 0.8;" data-field="coupleFull">Ananya &amp; Vikramaditya</div>
+        </div>
+
+        <div class="events-wrap" data-events-list data-events-layout="cards"></div>
+
+        <div class="venue-box">
+          <strong style="font-size: 9.5pt;">Dress Code</strong>
+          <span data-field="dressCode">Royal Indian Ethnic &amp; Festive Pastels</span>
+        </div>
+      </div>
+      <div class="page-number-tag">Page 02 &bull; Itinerary</div>
+    </section>
+
+    <!-- ===================== PAGE 3: FAMILY, VENUE & RSVP ===================== -->
+    <section class="pdf-page page-rsvp">
+      <div class="page-layer-frame"><svg viewBox="0 0 560 794" preserveAspectRatio="none" width="100%" height="100%">
+      <defs>
+        <linearGradient id="sikhGold" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#f6de97"/>
+          <stop offset="50%" stop-color="#d4a243"/>
+          <stop offset="100%" stop-color="#9e6f1e"/>
+        </linearGradient>
+      </defs>
+      <rect x="18" y="18" width="524" height="758" fill="none" stroke="url(#sikhGold)" stroke-width="2"/>
+      <rect x="28" y="28" width="504" height="738" fill="none" stroke="url(#sikhGold)" stroke-width="0.8"/>
+      <!-- Sikh Gurudwara Fluted Dome Arch -->
+      <path d="M 48 746 L 48 165 C 48 115, 175 110, 280 44 C 385 110, 512 115, 512 165 L 512 746 Z"
+            fill="none" stroke="url(#sikhGold)" stroke-width="1.8"/>
+      <path d="M 58 736 L 58 172 C 58 128, 178 122, 280 60 C 382 122, 502 128, 502 172 L 502 736 Z"
+            fill="none" stroke="url(#sikhGold)" stroke-width="0.7" opacity="0.7"/>
+      <!-- Spire -->
+      <line x1="280" y1="22" x2="280" y2="44" stroke="url(#sikhGold)" stroke-width="2"/>
+      <circle cx="280" cy="24" r="3.5" fill="url(#sikhGold)"/>
+    </svg></div>
+      <div class="page-content">
+        <div>
+          <div class="section-kicker">With Love &amp; Warmth</div>
+          <h2 class="section-heading" data-field="rsvpTitle">RSVP &amp; Best Compliments</h2>
+        </div>
+
+        <div>
+          <div class="family-block">
+            <h4 data-field="brideFull">Ananya Sharma</h4>
+            <p data-field="brideParents">Daughter of Smt. Meera &amp; Shri Rajeshwar Sharma</p>
+          </div>
+          <div class="family-block">
+            <h4 data-field="groomFull">Vikramaditya Kapoor</h4>
+            <p data-field="groomParents">Son of Smt. Sunita &amp; Shri Arvind Kapoor</p>
+          </div>
+          <div class="family-block">
+            <h4>Venue &amp; Contact</h4>
+            <p><strong data-field="venueName">Taj Falaknuma Palace</strong></p>
+            <p data-field="venueAddress">Engine Bowli, Falaknuma, Hyderabad, Telangana</p>
+            <p style="margin-top: 2mm; font-weight: 600;" data-field="rsvpPhone">+91 98480 12345 | +91 98490 67890</p>
+          </div>
+        </div>
+
+        <div>
+          <p style="font-size: 8.3pt; line-height: 1.55; opacity: 0.9; max-width: 96mm; margin: 0 auto 3mm;" data-field="rsvpNote">
+            Kindly grace the occasion with your presence and blessings. No boxed gifts, please.
+          </p>
+          <div class="hashtag-pill" data-field="hashtag">#AnanyaWedsVikram</div>
+        </div>
+      </div>
+      <div class="page-number-tag">Page 03 &bull; RSVP</div>
+    </section>
+
+  </main>
+
+  <script src="../js/wedding-data.js"></script>
+  <script src="../js/template-engine.js"></script>
+</body>
+</html>

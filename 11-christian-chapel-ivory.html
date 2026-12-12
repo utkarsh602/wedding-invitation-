@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chapel Lace & Pearl — Wedding PDF Invitation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Lato:wght@400;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/base-pdf.css" />
+  <style>
+
+          .pdf-page { background: #fdfdfc; color: #2d3748; }
+          .page-content { padding: 33mm 18mm 18mm; text-align: center; justify-content: space-between; }
+          .blessing { font-family: 'Playfair Display', serif; font-style: italic; font-size: 9.8pt; color: #3d5a80; max-width: 88mm; margin: 0 auto; line-height: 1.45; }
+          .host-line { font-size: 8.2pt; letter-spacing: 0.08em; text-transform: uppercase; color: #64748b; line-height: 1.5; }
+          .invite-line { font-family: 'Playfair Display', serif; font-style: italic; font-size: 11.5pt; color: #8c7040; }
+          .couple-names { font-family: 'Great Vibes', cursive; font-size: 34pt; color: #2b4464; line-height: 1.12; font-weight: 400; }
+          .couple-amp { display: block; font-family: 'Playfair Display', serif; font-style: italic; font-size: 16pt; color: #c4a46b; margin: 1mm 0; }
+          .date-ribbon { border-top: 1px solid #d9c8a9; border-bottom: 1px solid #d9c8a9; padding: 3.2mm 0; margin: 2mm 12mm; }
+          .date-main { font-family: 'Playfair Display', serif; font-size: 12pt; color: #2b4464; letter-spacing: 0.06em; }
+          .date-sub { font-size: 7.8pt; letter-spacing: 0.18em; text-transform: uppercase; color: #64748b; margin-top: 1mm; }
+          .venue-box { font-size: 8.5pt; color: #475569; line-height: 1.55; }
+          .venue-box strong { display: block; font-family: 'Playfair Display', serif; font-size: 11.5pt; color: #2b4464; }
+          .section-kicker { font-size: 7.6pt; letter-spacing: 0.24em; text-transform: uppercase; color: #c4a46b; font-weight: 700; }
+          .section-heading { font-family: 'Playfair Display', serif; font-size: 18pt; color: #2b4464; margin: 1.5mm 0; }
+          .events-wrap { display: flex; flex-direction: column; gap: 4mm; text-align: left; margin: 3mm 0; }
+          .event-row { display: grid; grid-template-columns: 28mm 7mm 1fr; gap: 2mm; align-items: start; }
+          .event-time-col { text-align: right; padding-top: 1mm; }
+          .event-date { font-size: 7.8pt; font-weight: 700; color: #2b4464; }
+          .event-time { font-size: 7.5pt; color: #8c7040; }
+          .event-dot-col { display: flex; justify-content: center; padding-top: 2mm; }
+          .event-dot { width: 8px; height: 8px; border-radius: 50%; background: #3d5a80; border: 2px solid #c4a46b; }
+          .event-info-col { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 6px; padding: 3mm 4mm; }
+          .event-name { font-family: 'Playfair Display', serif; font-size: 11pt; font-weight: 600; color: #2b4464; }
+          .event-venue { font-size: 8pt; color: #475569; margin-top: 0.8mm; }
+          .event-attire { font-size: 7.3pt; color: #8c7040; font-style: italic; margin-top: 0.8mm; }
+          .family-block { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 4.5mm; margin: 2.5mm 0; }
+          .family-block h4 { font-family: 'Playfair Display', serif; font-size: 11.5pt; color: #2b4464; margin: 0 0 1.2mm; }
+          .family-block p { font-size: 8.3pt; color: #475569; margin: 1mm 0; line-height: 1.5; }
+          .hashtag-pill { display: inline-block; border: 1px solid #3d5a80; color: #2b4464; padding: 1.6mm 5.5mm; border-radius: 999px; font-size: 8pt; letter-spacing: 0.14em; }
+        
+  </style>
+</head>
+<body data-default-blessing="What God has joined together, let no one separate">
+
+  <!-- Screen-Only Floating Toolbar (Auto-Hidden in PDF Export) -->
+  <header class="pdf-toolbar no-print">
+    <div class="pdf-toolbar-title">
+      <span>Chapel Lace & Pearl</span>
+      <span class="pdf-toolbar-badge">Christian Wedding &bull; 3-Page A5 PDF</span>
+    </div>
+    <div class="pdf-toolbar-actions">
+      <a href="../index.html" class="pdf-btn">&larr; All 12 Templates</a>
+      <button type="button" class="pdf-btn pdf-btn-primary" onclick="window.exportToPDF()">Save / Print as PDF</button>
+    </div>
+  </header>
+
+  <main class="pdf-document">
+
+    <!-- ===================== PAGE 1: COVER INVITATION ===================== -->
+    <section class="pdf-page page-cover">
+      <div class="page-layer-frame"><svg viewBox="0 0 560 794" preserveAspectRatio="none" width="100%" height="100%">
+      <rect x="22" y="22" width="516" height="750" fill="none" stroke="#c4a46b" stroke-width="1.2"/>
+      <rect x="30" y="30" width="500" height="734" fill="none" stroke="#d9d2c5" stroke-width="0.8"/>
+      <!-- Minimalist Cathedral Arch -->
+      <path d="M 60 734 L 60 220 C 60 110, 160 66, 280 66 C 400 66, 500 110, 500 220 L 500 734"
+            fill="none" stroke="#c4a46b" stroke-width="1.2" opacity="0.75"/>
+      <!-- Delicate Cross & Olive Sprig -->
+      <g transform="translate(280, 96)" stroke="#c4a46b" stroke-width="1.5" fill="none">
+        <line x1="0" y1="-16" x2="0" y2="16"/>
+        <line x1="-10" y1="-5" x2="10" y2="-5"/>
+        <path d="M-24 14 Q-12 6 0 12 Q12 6 24 14" stroke="#7f93a8" stroke-width="1.1"/>
+      </g>
+    </svg></div>
+      <div class="page-content">
+        
+        <div>
+          <div class="blessing" data-field="blessing">What God has joined together, let no one separate</div>
+          
+        </div>
+        <div>
+          <p class="host-line" data-field="hostLine">With the divine blessings of Smt. &amp; Shri Rajeshwar Sharma</p>
+          <p class="invite-line" data-field="inviteLine">Cordially invite you to celebrate the auspicious wedding of</p>
+          <h1 class="couple-names">
+            <span data-field="brideName">Ananya</span>
+            <span class="couple-amp">&amp;</span>
+            <span data-field="groomName">Vikramaditya</span>
+          </h1>
+        </div>
+        <div>
+          <div class="date-ribbon">
+            <div class="date-main" data-field="weddingDate">Saturday, 12 December 2026</div>
+            <div class="date-sub" data-field="weddingTime">7:30 PM Onwards</div>
+          </div>
+          <div class="venue-box">
+            <strong data-field="venueName">Taj Falaknuma Palace</strong>
+            <span data-field="venueAddress">Engine Bowli, Falaknuma, Hyderabad, Telangana</span>
+          </div>
+        </div>
+        
+      </div>
+      <div class="page-number-tag">Page 01 &bull; Invitation</div>
+    </section>
+
+    <!-- ===================== PAGE 2: WEDDING ITINERARY ===================== -->
+    <section class="pdf-page page-inner">
+      <div class="page-layer-frame"><svg viewBox="0 0 560 794" preserveAspectRatio="none" width="100%" height="100%">
+      <rect x="22" y="22" width="516" height="750" fill="none" stroke="#c4a46b" stroke-width="1.2"/>
+      <rect x="30" y="30" width="500" height="734" fill="none" stroke="#d9d2c5" stroke-width="0.8"/>
+      <!-- Minimalist Cathedral Arch -->
+      <path d="M 60 734 L 60 220 C 60 110, 160 66, 280 66 C 400 66, 500 110, 500 220 L 500 734"
+            fill="none" stroke="#c4a46b" stroke-width="1.2" opacity="0.75"/>
+      <!-- Delicate Cross & Olive Sprig -->
+      <g transform="translate(280, 96)" stroke="#c4a46b" stroke-width="1.5" fill="none">
+        <line x1="0" y1="-16" x2="0" y2="16"/>
+        <line x1="-10" y1="-5" x2="10" y2="-5"/>
+        <path d="M-24 14 Q-12 6 0 12 Q12 6 24 14" stroke="#7f93a8" stroke-width="1.1"/>
+      </g>
+    </svg></div>
+      <div class="page-content">
+        <div>
+          <div class="section-kicker">Celebration Schedule</div>
+          <h2 class="section-heading">Wedding Festivities</h2>
+          <div style="font-size: 8.5pt; opacity: 0.8;" data-field="coupleFull">Ananya &amp; Vikramaditya</div>
+        </div>
+
+        <div class="events-wrap" data-events-list data-events-layout="timeline"></div>
+
+        <div class="venue-box">
+          <strong style="font-size: 9.5pt;">Dress Code</strong>
+          <span data-field="dressCode">Royal Indian Ethnic &amp; Festive Pastels</span>
+        </div>
+      </div>
+      <div class="page-number-tag">Page 02 &bull; Itinerary</div>
+    </section>
+
+    <!-- ===================== PAGE 3: FAMILY, VENUE & RSVP ===================== -->
+    <section class="pdf-page page-rsvp">
+      <div class="page-layer-frame"><svg viewBox="0 0 560 794" preserveAspectRatio="none" width="100%" height="100%">
+      <rect x="22" y="22" width="516" height="750" fill="none" stroke="#c4a46b" stroke-width="1.2"/>
+      <rect x="30" y="30" width="500" height="734" fill="none" stroke="#d9d2c5" stroke-width="0.8"/>
+      <!-- Minimalist Cathedral Arch -->
+      <path d="M 60 734 L 60 220 C 60 110, 160 66, 280 66 C 400 66, 500 110, 500 220 L 500 734"
+            fill="none" stroke="#c4a46b" stroke-width="1.2" opacity="0.75"/>
+      <!-- Delicate Cross & Olive Sprig -->
+      <g transform="translate(280, 96)" stroke="#c4a46b" stroke-width="1.5" fill="none">
+        <line x1="0" y1="-16" x2="0" y2="16"/>
+        <line x1="-10" y1="-5" x2="10" y2="-5"/>
+        <path d="M-24 14 Q-12 6 0 12 Q12 6 24 14" stroke="#7f93a8" stroke-width="1.1"/>
+      </g>
+    </svg></div>
+      <div class="page-content">
+        <div>
+          <div class="section-kicker">With Love &amp; Warmth</div>
+          <h2 class="section-heading" data-field="rsvpTitle">RSVP &amp; Best Compliments</h2>
+        </div>
+
+        <div>
+          <div class="family-block">
+            <h4 data-field="brideFull">Ananya Sharma</h4>
+            <p data-field="brideParents">Daughter of Smt. Meera &amp; Shri Rajeshwar Sharma</p>
+          </div>
+          <div class="family-block">
+            <h4 data-field="groomFull">Vikramaditya Kapoor</h4>
+            <p data-field="groomParents">Son of Smt. Sunita &amp; Shri Arvind Kapoor</p>
+          </div>
+          <div class="family-block">
+            <h4>Venue &amp; Contact</h4>
+            <p><strong data-field="venueName">Taj Falaknuma Palace</strong></p>
+            <p data-field="venueAddress">Engine Bowli, Falaknuma, Hyderabad, Telangana</p>
+            <p style="margin-top: 2mm; font-weight: 600;" data-field="rsvpPhone">+91 98480 12345 | +91 98490 67890</p>
+          </div>
+        </div>
+
+        <div>
+          <p style="font-size: 8.3pt; line-height: 1.55; opacity: 0.9; max-width: 96mm; margin: 0 auto 3mm;" data-field="rsvpNote">
+            Kindly grace the occasion with your presence and blessings. No boxed gifts, please.
+          </p>
+          <div class="hashtag-pill" data-field="hashtag">#AnanyaWedsVikram</div>
+        </div>
+      </div>
+      <div class="page-number-tag">Page 03 &bull; RSVP</div>
+    </section>
+
+  </main>
+
+  <script src="../js/wedding-data.js"></script>
+  <script src="../js/template-engine.js"></script>
+</body>
+</html>

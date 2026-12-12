@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Udaipur Ivory Lotus — Wedding PDF Invitation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Lato:wght@400;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/base-pdf.css" />
+  <style>
+
+          .pdf-page { background: #fbf8f3; color: #233c39; }
+          .pdf-page.page-rsvp { background: linear-gradient(180deg, #f6efe4 0%, #fbf8f3 100%); }
+          .page-content { padding: 19mm 15mm 24mm; text-align: center; justify-content: space-between; }
+          .blessing { font-family: 'Cormorant Garamond', serif; font-size: 11pt; letter-spacing: 0.16em; text-transform: uppercase; color: #9c7232; font-weight: 600; }
+          .crest { color: #d17c83; margin: 1mm auto; }
+          .host-line { font-size: 8.4pt; letter-spacing: 0.08em; text-transform: uppercase; color: #4a625f; line-height: 1.5; }
+          .invite-line { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 12.5pt; color: #9c7232; }
+          .couple-names { font-family: 'Playfair Display', serif; font-size: 25pt; line-height: 1.15; color: #1e3b37; font-weight: 700; }
+          .couple-amp { display: block; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 20pt; color: #d17c83; margin: 1mm 0; }
+          .date-ribbon { border-top: 1px solid #d5b88a; border-bottom: 1px solid #d5b88a; padding: 3mm 0; margin: 2mm 14mm; }
+          .date-main { font-family: 'Playfair Display', serif; font-size: 12pt; color: #1e3b37; letter-spacing: 0.06em; }
+          .date-sub { font-size: 8pt; letter-spacing: 0.18em; text-transform: uppercase; color: #9c7232; margin-top: 1mm; }
+          .venue-box { font-size: 8.8pt; color: #465d5a; line-height: 1.5; }
+          .venue-box strong { display: block; font-family: 'Playfair Display', serif; font-size: 11.5pt; color: #1e3b37; }
+          .section-kicker { font-size: 7.8pt; letter-spacing: 0.25em; text-transform: uppercase; color: #b88a44; font-weight: 700; }
+          .section-heading { font-family: 'Playfair Display', serif; font-size: 19pt; color: #1e3b37; margin: 1.5mm 0 2mm; }
+          .events-wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 3.5mm; text-align: left; margin: 3mm 0; }
+          .event-grid-item { background: #ffffff; border: 1px solid #e7d9c4; border-top: 3px solid #d17c83; border-radius: 6px; padding: 3.8mm; }
+          .event-index { font-family: 'Playfair Display', serif; font-size: 13pt; color: #d5b88a; font-weight: 700; }
+          .event-name { font-family: 'Playfair Display', serif; font-size: 11pt; font-weight: 700; color: #1e3b37; margin: 1mm 0; }
+          .event-meta { font-size: 7.8pt; font-weight: 700; color: #9c7232; text-transform: uppercase; letter-spacing: 0.04em; }
+          .event-venue { font-size: 8pt; color: #4a625f; margin-top: 1.2mm; line-height: 1.35; }
+          .event-attire { font-size: 7.4pt; color: #b96970; margin-top: 1.2mm; font-style: italic; }
+          .family-block { background: #ffffff; border: 1px solid #e4d4bc; border-radius: 8px; padding: 4.5mm; margin: 2.5mm 0; }
+          .family-block h4 { font-family: 'Playfair Display', serif; font-size: 11.5pt; color: #1e3b37; margin: 0 0 1.2mm; }
+          .family-block p { font-size: 8.4pt; color: #465d5a; margin: 1mm 0; line-height: 1.5; }
+          .hashtag-pill { display: inline-block; background: #1e3b37; color: #fbf8f3; padding: 1.8mm 5.5mm; border-radius: 999px; font-size: 8pt; letter-spacing: 0.14em; }
+        
+  </style>
+</head>
+<body data-default-blessing="Om Shri Ganeshaya Namah">
+
+  <!-- Screen-Only Floating Toolbar (Auto-Hidden in PDF Export) -->
+  <header class="pdf-toolbar no-print">
+    <div class="pdf-toolbar-title">
+      <span>Udaipur Ivory Lotus</span>
+      <span class="pdf-toolbar-badge">Luxury Destination &bull; 3-Page A5 PDF</span>
+    </div>
+    <div class="pdf-toolbar-actions">
+      <a href="../index.html" class="pdf-btn">&larr; All 12 Templates</a>
+      <button type="button" class="pdf-btn pdf-btn-primary" onclick="window.exportToPDF()">Save / Print as PDF</button>
+    </div>
+  </header>
+
+  <main class="pdf-document">
+
+    <!-- ===================== PAGE 1: COVER INVITATION ===================== -->
+    <section class="pdf-page page-cover">
+      <div class="page-layer-frame"><svg viewBox="0 0 560 794" preserveAspectRatio="none" width="100%" height="100%">
+      <rect x="22" y="22" width="516" height="750" fill="none" stroke="#b88a44" stroke-width="1.4"/>
+      <rect x="30" y="30" width="500" height="734" fill="none" stroke="#b88a44" stroke-width="0.7"/>
+      <!-- Bottom Blooming Pichwai Lotuses -->
+      <g opacity="0.88">
+        <ellipse cx="110" cy="744" rx="46" ry="15" fill="#2f5a4c" opacity="0.22"/>
+        <ellipse cx="450" cy="744" rx="46" ry="15" fill="#2f5a4c" opacity="0.22"/>
+        <ellipse cx="280" cy="752" rx="68" ry="18" fill="#2f5a4c" opacity="0.26"/>
+        <!-- Center Lotus -->
+        <path d="M280 688 C268 708 268 730 280 744 C292 730 292 708 280 688 Z" fill="#df8f95"/>
+        <path d="M280 744 C258 734 248 712 258 698 C268 708 274 724 280 744 Z" fill="#ebb0b5"/>
+        <path d="M280 744 C302 734 312 712 302 698 C292 708 286 724 280 744 Z" fill="#ebb0b5"/>
+        <path d="M280 744 C246 742 230 726 238 712 C252 720 264 732 280 744 Z" fill="#d97b82" opacity="0.85"/>
+        <path d="M280 744 C314 742 330 726 322 712 C308 720 296 732 280 744 Z" fill="#d97b82" opacity="0.85"/>
+        <!-- Left & Right Lotus Buds -->
+        <path d="M110 706 C100 720 100 734 110 742 C120 734 120 720 110 706 Z" fill="#df8f95" opacity="0.85"/>
+        <path d="M450 706 C440 720 440 734 450 742 C460 734 460 720 450 706 Z" fill="#df8f95" opacity="0.85"/>
+      </g>
+      <!-- Top Fine Botanical Arc -->
+      <path d="M 140 54 Q 280 28 420 54" fill="none" stroke="#b88a44" stroke-width="1"/>
+      <circle cx="280" cy="41" r="4" fill="#df8f95" stroke="#b88a44" stroke-width="1"/>
+    </svg></div>
+      <div class="page-content">
+        
+        <div>
+          <div class="blessing" data-field="blessing">Om Shri Ganeshaya Namah</div>
+          <div class="crest"><svg width="78" height="44" viewBox="0 0 120 68" class="divider-svg">
+      <g fill="none" stroke="currentColor" stroke-width="1.6">
+        <path d="M60 10 C52 24, 48 38, 60 52 C72 38, 68 24, 60 10 Z" fill="currentColor" fill-opacity="0.18"/>
+        <path d="M60 52 C42 48, 30 34, 34 20 C44 26, 52 36, 60 52 Z" fill="currentColor" fill-opacity="0.12"/>
+        <path d="M60 52 C78 48, 90 34, 86 20 C76 26, 68 36, 60 52 Z" fill="currentColor" fill-opacity="0.12"/>
+        <path d="M60 52 C34 54, 18 46, 14 34 C28 36, 44 42, 60 52 Z"/>
+        <path d="M60 52 C86 54, 102 46, 106 34 C92 36, 76 42, 60 52 Z"/>
+        <line x1="8" y1="58" x2="112" y2="58" stroke-width="1" opacity="0.6"/>
+        <circle cx="60" cy="58" r="2.8" fill="currentColor"/>
+      </g>
+    </svg></div>
+        </div>
+        <div>
+          <p class="host-line" data-field="hostLine">With the divine blessings of Smt. &amp; Shri Rajeshwar Sharma</p>
+          <p class="invite-line" data-field="inviteLine">Cordially invite you to celebrate the auspicious wedding of</p>
+          <h1 class="couple-names">
+            <span data-field="brideName">Ananya</span>
+            <span class="couple-amp">&amp;</span>
+            <span data-field="groomName">Vikramaditya</span>
+          </h1>
+        </div>
+        <div>
+          <div class="date-ribbon">
+            <div class="date-main" data-field="weddingDate">Saturday, 12 December 2026</div>
+            <div class="date-sub" data-field="weddingTime">7:30 PM Onwards</div>
+          </div>
+          <div class="venue-box">
+            <strong data-field="venueName">Taj Falaknuma Palace</strong>
+            <span data-field="venueAddress">Engine Bowli, Falaknuma, Hyderabad, Telangana</span>
+          </div>
+        </div>
+        
+      </div>
+      <div class="page-number-tag">Page 01 &bull; Invitation</div>
+    </section>
+
+    <!-- ===================== PAGE 2: WEDDING ITINERARY ===================== -->
+    <section class="pdf-page page-inner">
+      <div class="page-layer-frame"><svg viewBox="0 0 560 794" preserveAspectRatio="none" width="100%" height="100%">
+      <rect x="22" y="22" width="516" height="750" fill="none" stroke="#b88a44" stroke-width="1.4"/>
+      <rect x="30" y="30" width="500" height="734" fill="none" stroke="#b88a44" stroke-width="0.7"/>
+      <!-- Bottom Blooming Pichwai Lotuses -->
+      <g opacity="0.88">
+        <ellipse cx="110" cy="744" rx="46" ry="15" fill="#2f5a4c" opacity="0.22"/>
+        <ellipse cx="450" cy="744" rx="46" ry="15" fill="#2f5a4c" opacity="0.22"/>
+        <ellipse cx="280" cy="752" rx="68" ry="18" fill="#2f5a4c" opacity="0.26"/>
+        <!-- Center Lotus -->
+        <path d="M280 688 C268 708 268 730 280 744 C292 730 292 708 280 688 Z" fill="#df8f95"/>
+        <path d="M280 744 C258 734 248 712 258 698 C268 708 274 724 280 744 Z" fill="#ebb0b5"/>
+        <path d="M280 744 C302 734 312 712 302 698 C292 708 286 724 280 744 Z" fill="#ebb0b5"/>
+        <path d="M280 744 C246 742 230 726 238 712 C252 720 264 732 280 744 Z" fill="#d97b82" opacity="0.85"/>
+        <path d="M280 744 C314 742 330 726 322 712 C308 720 296 732 280 744 Z" fill="#d97b82" opacity="0.85"/>
+        <!-- Left & Right Lotus Buds -->
+        <path d="M110 706 C100 720 100 734 110 742 C120 734 120 720 110 706 Z" fill="#df8f95" opacity="0.85"/>
+        <path d="M450 706 C440 720 440 734 450 742 C460 734 460 720 450 706 Z" fill="#df8f95" opacity="0.85"/>
+      </g>
+      <!-- Top Fine Botanical Arc -->
+      <path d="M 140 54 Q 280 28 420 54" fill="none" stroke="#b88a44" stroke-width="1"/>
+      <circle cx="280" cy="41" r="4" fill="#df8f95" stroke="#b88a44" stroke-width="1"/>
+    </svg></div>
+      <div class="page-content">
+        <div>
+          <div class="section-kicker">Celebration Schedule</div>
+          <h2 class="section-heading">Wedding Festivities</h2>
+          <div style="font-size: 8.5pt; opacity: 0.8;" data-field="coupleFull">Ananya &amp; Vikramaditya</div>
+        </div>
+
+        <div class="events-wrap" data-events-list data-events-layout="grid"></div>
+
+        <div class="venue-box">
+          <strong style="font-size: 9.5pt;">Dress Code</strong>
+          <span data-field="dressCode">Royal Indian Ethnic &amp; Festive Pastels</span>
+        </div>
+      </div>
+      <div class="page-number-tag">Page 02 &bull; Itinerary</div>
+    </section>
+
+    <!-- ===================== PAGE 3: FAMILY, VENUE & RSVP ===================== -->
+    <section class="pdf-page page-rsvp">
+      <div class="page-layer-frame"><svg viewBox="0 0 560 794" preserveAspectRatio="none" width="100%" height="100%">
+      <rect x="22" y="22" width="516" height="750" fill="none" stroke="#b88a44" stroke-width="1.4"/>
+      <rect x="30" y="30" width="500" height="734" fill="none" stroke="#b88a44" stroke-width="0.7"/>
+      <!-- Bottom Blooming Pichwai Lotuses -->
+      <g opacity="0.88">
+        <ellipse cx="110" cy="744" rx="46" ry="15" fill="#2f5a4c" opacity="0.22"/>
+        <ellipse cx="450" cy="744" rx="46" ry="15" fill="#2f5a4c" opacity="0.22"/>
+        <ellipse cx="280" cy="752" rx="68" ry="18" fill="#2f5a4c" opacity="0.26"/>
+        <!-- Center Lotus -->
+        <path d="M280 688 C268 708 268 730 280 744 C292 730 292 708 280 688 Z" fill="#df8f95"/>
+        <path d="M280 744 C258 734 248 712 258 698 C268 708 274 724 280 744 Z" fill="#ebb0b5"/>
+        <path d="M280 744 C302 734 312 712 302 698 C292 708 286 724 280 744 Z" fill="#ebb0b5"/>
+        <path d="M280 744 C246 742 230 726 238 712 C252 720 264 732 280 744 Z" fill="#d97b82" opacity="0.85"/>
+        <path d="M280 744 C314 742 330 726 322 712 C308 720 296 732 280 744 Z" fill="#d97b82" opacity="0.85"/>
+        <!-- Left & Right Lotus Buds -->
+        <path d="M110 706 C100 720 100 734 110 742 C120 734 120 720 110 706 Z" fill="#df8f95" opacity="0.85"/>
+        <path d="M450 706 C440 720 440 734 450 742 C460 734 460 720 450 706 Z" fill="#df8f95" opacity="0.85"/>
+      </g>
+      <!-- Top Fine Botanical Arc -->
+      <path d="M 140 54 Q 280 28 420 54" fill="none" stroke="#b88a44" stroke-width="1"/>
+      <circle cx="280" cy="41" r="4" fill="#df8f95" stroke="#b88a44" stroke-width="1"/>
+    </svg></div>
+      <div class="page-content">
+        <div>
+          <div class="section-kicker">With Love &amp; Warmth</div>
+          <h2 class="section-heading" data-field="rsvpTitle">RSVP &amp; Best Compliments</h2>
+        </div>
+
+        <div>
+          <div class="family-block">
+            <h4 data-field="brideFull">Ananya Sharma</h4>
+            <p data-field="brideParents">Daughter of Smt. Meera &amp; Shri Rajeshwar Sharma</p>
+          </div>
+          <div class="family-block">
+            <h4 data-field="groomFull">Vikramaditya Kapoor</h4>
+            <p data-field="groomParents">Son of Smt. Sunita &amp; Shri Arvind Kapoor</p>
+          </div>
+          <div class="family-block">
+            <h4>Venue &amp; Contact</h4>
+            <p><strong data-field="venueName">Taj Falaknuma Palace</strong></p>
+            <p data-field="venueAddress">Engine Bowli, Falaknuma, Hyderabad, Telangana</p>
+            <p style="margin-top: 2mm; font-weight: 600;" data-field="rsvpPhone">+91 98480 12345 | +91 98490 67890</p>
+          </div>
+        </div>
+
+        <div>
+          <p style="font-size: 8.3pt; line-height: 1.55; opacity: 0.9; max-width: 96mm; margin: 0 auto 3mm;" data-field="rsvpNote">
+            Kindly grace the occasion with your presence and blessings. No boxed gifts, please.
+          </p>
+          <div class="hashtag-pill" data-field="hashtag">#AnanyaWedsVikram</div>
+        </div>
+      </div>
+      <div class="page-number-tag">Page 03 &bull; RSVP</div>
+    </section>
+
+  </main>
+
+  <script src="../js/wedding-data.js"></script>
+  <script src="../js/template-engine.js"></script>
+</body>
+</html>
